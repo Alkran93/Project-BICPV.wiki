@@ -1,5 +1,3 @@
-# 🧩 Definición del Producto
-
 ## 1. Descripción del problema y solución software
 
 
