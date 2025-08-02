@@ -1,7 +1,3 @@
-# Fachadas Solares Fotovoltaicas
-
----
-
 ## 📁 Índice de secciones
 
 - Definición del Producto
