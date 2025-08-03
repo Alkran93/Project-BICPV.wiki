@@ -14,8 +14,6 @@
 
 ## 3. Público objetivo y contexto
 
-## 3. Público objetivo y contexto
-
 'Describir el perfil de usuarios: investigadores y académicos. Incluir diagrama de contexto si aplica.'
 
 ## 4. Proceso de interacción
