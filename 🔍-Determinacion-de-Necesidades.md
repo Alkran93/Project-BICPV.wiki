@@ -1,5 +1,3 @@
-# 🔍 Determinación de Necesidades
-
 ## 1. Requisitos funcionales
 
 [Lista de funcionalidades esperadas del dashboard. Basado en el documento técnico.]
