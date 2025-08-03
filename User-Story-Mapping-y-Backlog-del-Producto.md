@@ -1,8 +1,8 @@
-# Story Mapping
+# 1.Mapping
 Imagen o enlace (Miro, Canva).
 
-# Backlog del producto
+# 2.Backlog del producto
 Enlace al board (GitHub Projects, Trello, etc.).
 
-# Sprint 1 Planning
+# 3.Sprint 1 Planning
 Historias seleccionadas, tareas, criterios de aceptación, responsables.
