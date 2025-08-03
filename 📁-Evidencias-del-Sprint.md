@@ -1,5 +1,3 @@
-## Evidencias del Sprint
-
 ## 🔹 Reuniones con el Cliente
 
 ![PHOTO-2025-07-29-14-23-19](https://github.com/user-attachments/assets/01b2f46d-8cb2-4ffd-8d72-798f65f33ea0)
