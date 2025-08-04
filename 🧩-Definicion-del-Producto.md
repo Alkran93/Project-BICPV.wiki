@@ -25,6 +25,5 @@
 | Término                   | Definición                                                                 |
 |---------------------------|----------------------------------------------------------------------------|
 | BICPV                     | Fachada solar con concentración fotovoltaica integrada.                    |
-| Dashboard                 | Tablero interactivo para visualizar y analizar datos.                      |
 | Irradiancia               | Potencia solar recibida por unidad de área.                                |
 | Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
