@@ -1,4 +1,4 @@
-## 1. Prototipo interactivo🎨
+## 1. Prototipo interactivo
 
 [Enlace a Figma, Marvel u otra herramienta.]
 
