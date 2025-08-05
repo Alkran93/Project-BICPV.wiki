@@ -6,7 +6,7 @@
 
 ## 🔹Reuniones en equipo
 ### 1.Planeación:
- <img width="1920" height="720" alt="Screenshot 2025-08-03 095340" src="https://github.com/user-attachments/assets/b4b2865c-68b8-44db-b97a-f5db48807b96" />
+ <img alt="Screenshot 2025-08-03 095340" src="https://github.com/user-attachments/assets/b4b2865c-68b8-44db-b97a-f5db48807b96" />
 
 ### 2. Revisión de avances:
-<img width="1920" height="720" alt="Screenshot 2025-07-31 061457" src="https://github.com/user-attachments/assets/a074576a-c904-4b69-8d99-5483bee2434b" />
+<img alt="Screenshot 2025-07-31 061457" src="https://github.com/user-attachments/assets/a074576a-c904-4b69-8d99-5483bee2434b" />
