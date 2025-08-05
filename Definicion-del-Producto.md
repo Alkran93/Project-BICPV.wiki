@@ -50,3 +50,8 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 | BICPV                     | Building-Integrated Concentrated Photovoltaics                             |
 | Irradiancia               | Potencia solar recibida por unidad de área.                                |
 | Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
+| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
+| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
+| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
+| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
+| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
