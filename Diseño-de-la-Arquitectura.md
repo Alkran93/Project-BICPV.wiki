@@ -1,4 +1,4 @@
-## 1. Alcance del MVP
+## 1. Alcance del MVP 🏗️
 
 [Definir qué funcionalidades mínimas tendrá el producto.]
 
