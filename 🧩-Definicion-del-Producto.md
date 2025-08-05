@@ -1,4 +1,27 @@
 ## 1. Descripción del problema y solución software
+El Grupo GRID de la Universidad EAFIT, dedicado a la investigación en eficiencia energética y tecnologías solares, está desarrollando un sistema de fachadas solares fotovoltaicas con concentración integrada (BICPV). Como parte de este proyecto, se busca comparar el desempeño de dos fachadas con diferentes configuraciones: una equipada con sistema de refrigeración activa y otra sin él. Para lograrlo, se requiere monitorear variables térmicas, ambientales y eléctricas en tiempo real. 
+
+Actualmente, el grupo no cuenta con una herramienta digital que permita visualizar, analizar y comparar de forma simultánea los datos recolectados por los sensores instalados en ambas fachadas. Esta carencia limita la validación experimental, el análisis de eficiencia energética y la toma de decisiones para optimizar el diseño de las fachadas solares en entornos urbanos. 
+
+Para resolver esta necesidad, se propone el desarrollo de un sistema de monitoreo en tiempo real que integre adquisición de datos, almacenamiento estructurado, visualización interactiva y análisis comparativo. Este software, concebido como un producto mínimo viable (MVP), incluye: 
+
+- Adquisición de datos desde sensores instalados en ambas fachadas, incluyendo temperatura superficial, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada. 
+
+- Almacenamiento estructurado en una base de datos PostgreSQL, con capacidad de escalabilidad para nuevos sensores. 
+
+- Dashboards interactivos accesibles desde red local, que permiten visualizar y comparar simultáneamente el desempeño de ambas fachadas. 
+
+- Módulo de autenticación con perfiles diferenciados (administrador y consulta) para garantizar seguridad y control de acceso. 
+
+- Exportación de datos en formatos como CSV o Excel para facilitar el análisis externo. 
+
+- Interfaz amigable diseñada para investigadores y académicos, con visualización clara de variables clave. 
+
+- Compatibilidad con hardware existente, incluyendo sensores validados por el equipo de investigación. 
+
+- Integración con Raspberry Pi 4, que actúa como unidad central de procesamiento y comunicación con los sensores. 
+
+Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comportamiento energético y térmico de las fachadas solares, validar sus * * diseños mediante simulaciones y pruebas experimentales, y avanzar hacia la implementación de soluciones urbanas más sostenibles. 
 
 
 
