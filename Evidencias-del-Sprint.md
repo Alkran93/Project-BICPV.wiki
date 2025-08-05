@@ -1,7 +1,7 @@
 #  🔹 Reuniones con el Cliente
 ## Sprint 0
 ![PHOTO-2025-07-29-14-23-19](https://github.com/user-attachments/assets/bc7d532f-6bbe-438a-9287-0045d35bbaef)
-<img src="https://github.com/user-attachments/assets/7ac03de4-9bba-4158-84be-90e42bd3cec4" />
+<img src="https://github.com/user-attachments/assets/13d786c4-ac62-4e3f-8449-1844a658663d" />
 
 
 ***
