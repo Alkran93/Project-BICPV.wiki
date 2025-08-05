@@ -1,4 +1,4 @@
-## 1. Story Mapping 🧭 
+## 1. Story Mapping 
 
 [Insertar imagen o enlace al mapa de historias.]
 
