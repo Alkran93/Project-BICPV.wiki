@@ -55,11 +55,12 @@ Cada componente cumple una función específica dentro del sistema y se comunica
 | Backend API                | Expone servicios REST y WebSockets para enviar datos al frontend en tiempo real, manejar alertas y controlar el sistema de refrigeración. | FastAPI, WebSockets                            |
 | Base de Datos              | Almacena los datos recolectados por los sensores, organizados por fachada, tipo de variable y timestamp. Optimizada para consultas históricas. | TimescaleDB                                    |
 | Cache de Datos             | Mejora el rendimiento en la visualización en tiempo real, almacenando temporalmente los datos más recientes. | Redis                                          |
+| Infraestructura            | Contenedores y orquestación para desplegar el sistema de forma modular y escalable dentro del laboratorio. | Docker, Kubernetes, red local (sin cloud)      |
 | Sistema de Recolección     | Recibe datos desde sensores físicos instalados en ambas fachadas. Los sensores están organizados por tipo de variable (temperatura, presión, irradiancia, etc.). | Sensores físicos + protocolo MQTT/HTTP         |
 | Módulo de Exportación      | Permite descargar datos en formato CSV y generar reportes en PDF con gráficos seleccionados. | Python (pandas, matplotlib, reportlab)         |
 | Módulo de Alertas          | Detecta fallos en sensores o comportamiento anómalo del sistema de refrigeración y genera alertas automáticas en la interfaz. | FastAPI + lógica de negocio + WebSockets       |
 | Control del Sistema        | Permite encender o apagar el sistema de refrigeración desde la interfaz web. | FastAPI + GPIO/relés (según hardware disponible) |
-| Infraestructura            | Contenedores y orquestación para desplegar el sistema de forma modular y escalable dentro del laboratorio. | Docker, Kubernetes, red local (sin cloud)      |
+
 
 
 ***
