@@ -19,7 +19,7 @@ Para resolver esta necesidad, se propone el desarrollo de un sistema de monitore
 
 - Integración con Raspberry Pi 4, que actúa como unidad central de procesamiento y comunicación con los sensores. 
 
-Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comportamiento energético y térmico de las fachadas solares, validar sus * * diseños mediante simulaciones y pruebas experimentales, y avanzar hacia la implementación de soluciones urbanas más sostenibles. 
+Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comportamiento energético y térmico de las fachadas solares, validar sus diseños mediante simulaciones y pruebas experimentales, y avanzar hacia la implementación de soluciones urbanas más sostenibles. 
 
 ## 2. Personas y roles del equipo
 
