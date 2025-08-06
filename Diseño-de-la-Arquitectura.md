@@ -2,31 +2,41 @@
 Desarrollar una plataforma de monitoreo en tiempo real que permita evaluar y comparar el rendimiento de dos configuraciones de fachadas solares fotovoltaicas: una equipada con sistema de refrigeración activa y otra sin él. Esta herramienta está orientada a facilitar la recolección, almacenamiento estructurado, visualización y análisis de variables clave —como temperatura superficial, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada con el fin de estudiar su comportamiento energético, térmico y ambiental en condiciones controladas de laboratorio.
 
 El MVP incluye:
-- Registro continuo de variables relevantes mediante sensores distribuidos en ambas fachadas.
-- Visualización básica de datos a través de dashboards accesibles desde la red local, permitiendo una interpretación rápida y clara.
-- Comparación simultánea entre ambas configuraciones mediante gráficos conjuntos que faciliten el análisis comparativo.
-- Almacenamiento estructurado de los datos recolectados en una base de datos relacional, optimizada para consultas históricas y análisis posteriores.
-- Integración con sensores organizados por fachada y tipo de variable medida, asegurando una arquitectura modular y escalable.
-
+* Pantalla principal sin login, con visualización inmediata del estado actual de ambas fachadas.
+* Visualización general comparativa de ambas fachadas, mostrando variables clave como temperatura superficial, irradiancia solar, velocidad del viento, humedad relativa y potencia generada.
+* Navegación por filtros, que permite seleccionar una fachada específica para explorar sus datos individuales.
+* Visualización de sensores térmicos, incluyendo temperaturas individuales de los sensores en la fachada sin refrigeración y promedios por panel.
+* Gráficos básicos (líneas y barras) para facilitar la interpretación de datos en tiempo real.
+* Comparación gráfica entre ambas fachadas, incluyendo potencia vs irradiancia y temperaturas promedio.
+* Monitoreo del sistema de refrigeración, con visualización de temperatura del refrigerante, presión, caudal y temperatura del agua en el intercambiador.
+* Alertas automáticas por fallos en sensores o comportamiento anómalo del sistema de refrigeración.
+* Exportación de datos en formato CSV para análisis externo.
+* Generación de reportes básicos en PDF con gráficos seleccionados.
+* Almacenamiento estructurado en una base de datos relacional optimizada para consultas históricas.
 
 ***
 
-## 2. Requisitos no funcionales
-Rendimiento: El sistema debe almacenar y mostrar datos en tiempo real con un retardo máximo de 3 segundos.
+## 2. Dimensiones del sistema y Requisitos no funcionales
+### 2.1 Dimensiones del Sistema
+* **Usuarios esperados:** Entre 5 y 10 personas, principalmente investigadores y estudiantes del Grupo GRID de la Universidad EAFIT.
+* **Frecuencia de recolección de datos:** Cada 3 a 5 segundos por sensor, configurable según las necesidades del experimento.
+* **Volumen estimado de datos:** Miles de registros diarios, dependiendo del número de sensores activos y la frecuencia de muestreo.
+* **Entorno de uso:** Laboratorio controlado con acceso a red local, lo que garantiza condiciones estables de conectividad y operación.
+* **Peticiones esperadas al sistema:** Entre 1 y 5 peticiones por segundo en condiciones normales, principalmente para visualización de datos y actualización de gráficos.
+* **Escenarios de uso:** Visualización en tiempo real, análisis comparativo, exportación de datos y generación de reportes, sin necesidad de conexión a internet ni autenticación de usuarios.
 
-Disponibilidad: Debe estar operativo al menos el 95% del tiempo en horarios de laboratorio.
+### 2.2 Requisitos no funcionales
 
-Seguridad: Acceso autenticado mediante usuario y contraseña, con roles diferenciados.
-
-Usabilidad: Interfaz intuitiva y accesible para investigadores y académicos, sin necesidad de conocimientos técnicos avanzados.
-
-Mantenibilidad: Código modular y documentado, que facilite el mantenimiento y futuras extensiones del sistema.
-
-Compatibilidad: Compatible con hardware y sensores existentes (según lo confirme el cliente).
-
-Escalabilidad: Si se quieren añadir nuevas variables y/o sensores se debe tener la facilidad para añadirlos sin necesidad de rediseñar la arquitectura existente.
-
-
+| Categoría       | Requisito                                                                 |
+|-----------------|---------------------------------------------------------------------------|
+| Rendimiento     | El sistema debe mostrar y actualizar los datos en tiempo real con un retardo máximo de 3 segundos. |
+| Disponibilidad  | Debe estar operativo al menos el 95% del tiempo durante los horarios de laboratorio. |
+| Seguridad       | No se requiere autenticación. El acceso está restringido físicamente mediante red local. Se recomienda proteger el backend y la base de datos con reglas de red. |
+| Usabilidad      | La interfaz debe ser intuitiva y clara, accesible para usuarios no técnicos. |
+| Accesibilidad   | Debe garantizar contraste adecuado, uso de colores diferenciables y etiquetas claras en gráficos. |
+| Mantenibilidad  | El código debe ser modular y documentado para facilitar mantenimiento y futuras extensiones. |
+| Compatibilidad  | Debe ser compatible con el hardware y sensores existentes, según especificaciones del cliente. |
+| Escalabilidad   | La arquitectura debe permitir añadir nuevos sensores y variables sin rediseñar el sistema. |
 
 ***
 
