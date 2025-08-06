@@ -60,12 +60,12 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
    * Electroválvulas y actuadores para control de flujo en sistemas de refrigeración. 
    * Red local del laboratorio para comunicación interna. 
 
-### 3.2.2 Software involucrado: 
+  ### 3.2.2 Software involucrado: 
 
-* Sistema de monitoreo desarrollado como MVP. 
-* Base de datos PostgreSQL para almacenamiento estructurado. 
-* Dashboard web para visualización y análisis. 
-* Scripts de control y procesamiento de datos en Python.
+   * Sistema de monitoreo desarrollado como MVP. 
+   * Base de datos PostgreSQL para almacenamiento estructurado. 
+   * Dashboard web para visualización y análisis. 
+   * Scripts de control y procesamiento de datos en Python.
 
 ***
 
