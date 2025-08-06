@@ -35,7 +35,23 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ## 3. Público objetivo y contexto
 
-'Describir el perfil de usuarios: investigadores y académicos. Incluir diagrama de contexto si aplica.'
+### Público objetivo: 
+
+### Usuarios del sistema (Grupo GRID - Universidad EAFIT): 
+
+* Investigadores y estudiantes que participan en proyectos de investigación sobre eficiencia energética y sistemas solares. 
+
+* Todos los usuarios tienen acceso a las mismas funcionalidades del sistema. 
+
+* Actividades comunes: 
+
+      Visualizar datos en tiempo real.`
+
+      Analizar configuraciones de fachadas solares. `
+
+      Validar hipótesis y generar reportes`.
+
+      Exportar información y generar gráficos personalizados. 
 
 ## 4. Proceso de interacción
 
