@@ -21,6 +21,8 @@ Para resolver esta necesidad, se propone el desarrollo de un sistema de monitore
 
 Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comportamiento energético y térmico de las fachadas solares, validar sus diseños mediante simulaciones y pruebas experimentales, y avanzar hacia la implementación de soluciones urbanas más sostenibles. 
 
+***
+
 ## 2. Personas y roles del equipo
 
 | Nombre                  | Correo institucional        | Rol en el proyecto         |
@@ -30,6 +32,8 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 | Daniela Alvarez        | dalvareza1@eafit.edu.co      | Desarrollador              |
 | Santiago Cardenas      | sacardenal@eafit.edu.co      | Tester                     |
 | Manuela Caro           | mcarov@eafit.edu.co          | UX/UI Designer             |
+
+***
 
 ## 3. Público objetivo y contexto
 
@@ -46,6 +50,24 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
   * Analizar configuraciones de fachadas solares. 
   * Validar hipótesis y generar reportes.
   * Exportar información y generar gráficos personalizados. 
+
+### Contexto de interacción tecnológica: 
+
+### Hardware involucrado: 
+
+* Sensores de temperatura, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada. 
+* Raspberry Pi 4 como unidad de adquisición y procesamiento local. 
+* Electroválvulas y actuadores para control de flujo en sistemas de refrigeración. 
+* Red local del laboratorio para comunicación interna. 
+
+### Software involucrado: 
+
+* Sistema de monitoreo desarrollado como MVP. 
+* Base de datos PostgreSQL para almacenamiento estructurado. 
+* Dashboard web para visualización y análisis. 
+* Scripts de control y procesamiento de datos en Python.
+
+***
 
 ## 4. Proceso de interacción
 
@@ -102,6 +124,8 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
   - Alertas  
   - Exportaciones  
   - Eventos relevantes
+
+***
 
 ## 5. Glosario de términos
 
