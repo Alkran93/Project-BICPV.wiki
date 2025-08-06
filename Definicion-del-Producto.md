@@ -11,8 +11,6 @@ Para resolver esta necesidad, se propone el desarrollo de un sistema de monitore
 
 - Dashboards interactivos accesibles desde red local, que permiten visualizar y comparar simultáneamente el desempeño de ambas fachadas. 
 
-- Módulo de autenticación con perfiles diferenciados (administrador y consulta) para garantizar seguridad y control de acceso. 
-
 - Exportación de datos en formatos como CSV o Excel para facilitar el análisis externo. 
 
 - Interfaz amigable diseñada para investigadores y académicos, con visualización clara de variables clave. 
