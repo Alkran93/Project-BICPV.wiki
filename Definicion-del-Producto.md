@@ -51,7 +51,61 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ## 4. Proceso de interacción
 
-'Describir el flujo de uso del tablero de visualización. Incluir diagrama de flujo si aplica.'
+## Uso del Sistema para Investigadores o Estudiantes
+
+## Acceso al Sistema
+
+- El usuario abre la aplicación web desde un navegador conectado a la red local del laboratorio.  
+- **No se requiere autenticación.**
+
+## Vista General de las Fachadas
+
+- El sistema muestra un **dashboard** con todas las variables relevantes:
+  - Temperatura  
+  - Irradiancia  
+  - Potencia  
+  - Entre otras...
+- Permite una **comparación rápida y general** del estado actual de cada fachada solar.
+
+## Selección de Fachada o Módulo Específico
+
+- El usuario puede seleccionar una fachada o un módulo individual.  
+- Al hacerlo, se accede a **datos más detallados**.
+
+## Filtrado y Análisis
+
+- Posibilidad de aplicar **filtros** por:
+  - Fecha  
+  - Variable  
+  - Condición climática
+- Permite identificar:
+  - Puntos críticos  
+  - Anomalías  
+  - Zonas con bajo rendimiento
+
+## Visualización Personalizada
+
+- El usuario puede generar **gráficos personalizados**:
+  - Líneas  
+  - Barras  
+  - Mapas térmicos
+- Se pueden comparar variables:
+  - Entre fachadas  
+  - Entre módulos de una misma fachada
+
+## Exportación de Datos
+
+- Descarga de datos en formatos como:
+  - CSV  
+  - Excel
+- Posibilidad de **guardar visualizaciones** para consultas futuras.
+
+## Consulta de Historial
+
+- El sistema muestra registros de:
+  - Alertas  
+  - Exportaciones  
+  - Eventos relevantes
 
 ## 5. Glosario de términos
 
