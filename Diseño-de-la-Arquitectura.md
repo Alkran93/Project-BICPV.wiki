@@ -30,7 +30,7 @@ El **MVP** incluye:
 |-----------------|---------------------------------------------------------------------------|
 | Rendimiento     | El sistema debe mostrar y actualizar los datos en tiempo real con un retardo máximo de 3 segundos. |
 | Disponibilidad  | Debe estar operativo al menos el 95% del tiempo durante los horarios de laboratorio. |
-| Seguridad       | No se requiere autenticación. El acceso está restringido físicamente mediante red local. Se recomienda proteger el backend y la base de datos con reglas de red. |
+| Seguridad       | No se requiere autenticación. El acceso está restringido físicamente mediante red local. 
 | Usabilidad      | La interfaz debe ser intuitiva y clara, accesible para usuarios no técnicos. |
 | Accesibilidad   | Debe garantizar contraste adecuado, uso de colores diferenciables y etiquetas claras en gráficos. |
 | Mantenibilidad  | El código debe ser modular y documentado para facilitar mantenimiento y futuras extensiones. |
