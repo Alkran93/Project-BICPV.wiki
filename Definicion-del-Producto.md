@@ -45,13 +45,18 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ## 5. Glosario de términos
 
-| Término                   | Definición                                                                 |
-|---------------------------|----------------------------------------------------------------------------|
-| BICPV                     | Building-Integrated Concentrated Photovoltaics                             |
-| Irradiancia               | Potencia solar recibida por unidad de área.                                |
-| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
-| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
-| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
-| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
-| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
-| Raspberry Pi              | Microcomputador utilizado para adquisición y control de sensores.          |
+| Término              | Definición                                                                 |
+|----------------------|----------------------------------------------------------------------------|
+| BICPV                | Building-Integrated Concentrated Photovoltaics.                            |
+| Irradiancia          | Potencia solar recibida por unidad de área.                                |
+| Panel fotovoltaico   | Dispositivo que convierte energía solar en energía eléctrica.              |
+| Compresor            | Componente del sistema de refrigeración que aumenta presión y temperatura. |
+| Evaporador           | Parte que enfría el refrigerante al absorber calor.                        |
+| Condensador          | Dispositivo que disipa el calor del refrigerante al ambiente.              |
+| DS18B20              | Sensor digital de temperatura.                                             |
+| Irradiancia          | Cantidad de radiación solar por unidad de área (W/m²).                      |
+| Caudal               | Volumen de agua circulante por minuto (L/min).                              |
+| PCB                  | Placa de circuito impreso personalizada.                                   |
+| R134a                | Refrigerante utilizado en sistemas de compresión de vapor.                 |
+| Electro-válvula      | Dispositivo de control de flujo electrónico del refrigerante.              |
+| Módulo               | Unidad individual de un sistema fotovoltaico, compuesta por celdas solares encapsuladas. |
