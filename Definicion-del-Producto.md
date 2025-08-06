@@ -37,9 +37,9 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ## 3. Público objetivo y contexto
 
-### Público objetivo: 
+### 3.1 Público objetivo: 
 
-#### Usuarios del sistema (Grupo GRID - Universidad EAFIT): 
+#### 3.1.1 Usuarios del sistema (Grupo GRID - Universidad EAFIT): 
 
 * Investigadores y estudiantes que participan en proyectos de investigación sobre eficiencia energética y sistemas solares. 
 
@@ -51,16 +51,16 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
   * Validar hipótesis y generar reportes.
   * Exportar información y generar gráficos personalizados. 
 
-#### Contexto de interacción tecnológica: 
+#### 3.2 Contexto de interacción tecnológica: 
 
-  ### Hardware involucrado: 
+  ### 3.2.1 Hardware involucrado: 
 
    * Sensores de temperatura, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada. 
    * Raspberry Pi 4 como unidad de adquisición y procesamiento local. 
    * Electroválvulas y actuadores para control de flujo en sistemas de refrigeración. 
    * Red local del laboratorio para comunicación interna. 
 
-### Software involucrado: 
+### 3.2.2 Software involucrado: 
 
 * Sistema de monitoreo desarrollado como MVP. 
 * Base de datos PostgreSQL para almacenamiento estructurado. 
