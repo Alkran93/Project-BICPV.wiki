@@ -14,7 +14,6 @@ URL: https://es.iammeter.com/applications/solar-pv-system-monitoring
 IAMMETER está orientado principalmente al monitoreo energético comercial y residencial, mientras que el sistema propuesto se enfoca en la comparación científica entre dos configuraciones de fachada solar en un entorno de investigación, incluyendo variables térmicas, ambientales y estructurales. 
 
 <img src="https://github.com/user-attachments/assets/58bc3fc6-ae63-424d-9cb8-f54c3dbd5aa5" />
-<img src="https://github.com/user-attachments/assets/99124c5c-29c3-45a8-9c0b-fab75ea6b0a9" />
 
 ###  2. SolarEdge Monitoring Platform 
 
