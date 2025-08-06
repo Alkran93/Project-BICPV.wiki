@@ -1,13 +1,13 @@
 ## 1. Requisitos funcionales
-* Adquisición de datos desde sensores: El sistema debe recibir datos en tiempo real desde sensores instalados en las fachadas solares. 
-* Validación de datos: El sistema debe verificar que los datos recibidos sean consistentes y estén libres de errores. 
-* Procesamiento y control: El sistema debe aplicar reglas de negocio para transformar los datos en información útil y ejecutar acciones de control si es necesario. 
-* Análisis de datos: El sistema debe identificar puntos críticos, obstrucciones o lecturas anómalas. 
-* Generación de alertas: El sistema debe emitir alertas cuando se detecte información crítica que requiera atención inmediata. 
-* Visualización de datos: El sistema debe mostrar los datos en dashboards interactivos, permitiendo la comparación entre fachadas. 
-* Exportación de información: El usuario debe poder guardar los datos en formatos como CSV o Excel, incluyendo metadatos relevantes. 
-* Creación de gráficos personalizados: El usuario debe poder seleccionar módulos, variables y tipos de gráficos para generar visualizaciones específicas. 
-* Registro de actividad: El sistema debe mantener un historial de alertas, acciones y exportaciones realizadas. 
+* **Adquisición de datos desde sensores:** El sistema debe recibir datos en tiempo real desde sensores instalados en las fachadas solares. 
+* **Validación de datos:** El sistema debe verificar que los datos recibidos sean consistentes y estén libres de errores. 
+* **Procesamiento y control:** El sistema debe aplicar reglas de negocio para transformar los datos en información útil y ejecutar acciones de control si es necesario. 
+* **Análisis de datos:** El sistema debe identificar puntos críticos, obstrucciones o lecturas anómalas. 
+* **Generación de alertas:** El sistema debe emitir alertas cuando se detecte información crítica que requiera atención inmediata. 
+* **Visualización de datos:** El sistema debe mostrar los datos en dashboards interactivos, permitiendo la comparación entre fachadas. 
+* **Exportación de información:** El usuario debe poder guardar los datos en formatos como CSV o Excel, incluyendo metadatos relevantes. 
+* **Creación de gráficos personalizados:** El usuario debe poder seleccionar módulos, variables y tipos de gráficos para generar visualizaciones específicas. 
+* **Registro de actividad:** El sistema debe mantener un historial de alertas, acciones y exportaciones realizadas. 
 
 ***
 
