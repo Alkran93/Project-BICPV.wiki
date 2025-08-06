@@ -1,10 +1,19 @@
 ## 1. Requisitos funcionales
+* Adquisición de datos desde sensores: El sistema debe recibir datos en tiempo real desde sensores instalados en las fachadas solares. 
+* Validación de datos: El sistema debe verificar que los datos recibidos sean consistentes y estén libres de errores. 
+* Procesamiento y control: El sistema debe aplicar reglas de negocio para transformar los datos en información útil y ejecutar acciones de control si es necesario. 
+* Análisis de datos: El sistema debe identificar puntos críticos, obstrucciones o lecturas anómalas. 
+* Generación de alertas: El sistema debe emitir alertas cuando se detecte información crítica que requiera atención inmediata. 
+* Visualización de datos: El sistema debe mostrar los datos en dashboards interactivos, permitiendo la comparación entre fachadas. 
+* Exportación de información: El usuario debe poder guardar los datos en formatos como CSV o Excel, incluyendo metadatos relevantes. 
+* Creación de gráficos personalizados: El usuario debe poder seleccionar módulos, variables y tipos de gráficos para generar visualizaciones específicas. 
+* Registro de actividad: El sistema debe mantener un historial de alertas, acciones y exportaciones realizadas. 
 
-[Lista de funcionalidades esperadas del dashboard. Basado en el documento técnico.]
+***
 
 ## 2. Exploración de antecedentes
 
-###  1. IAMMETER Cloud 
+###  2.1 IAMMETER Cloud 
 
 URL: https://es.iammeter.com/applications/solar-pv-system-monitoring 
 
@@ -15,7 +24,7 @@ IAMMETER está orientado principalmente al monitoreo energético comercial y res
 
 <img src="https://github.com/user-attachments/assets/58bc3fc6-ae63-424d-9cb8-f54c3dbd5aa5" />
 
-###  2. SolarEdge Monitoring Platform 
+###  2.2 SolarEdge Monitoring Platform 
 
 URL: https://www.solaredge.com/es/products/software-tools/monitoring-platform 
 
@@ -26,7 +35,7 @@ SolarEdge está diseñado para la gestión de grandes instalaciones solares come
 
 <img src="https://github.com/user-attachments/assets/8584c2d6-64df-4cd6-a046-56946fe571f3" />
 
-###  3. APsystems EMA 
+###  2.3 APsystems EMA 
 
 URL: https://latam.apsystems.com/apsystems-ema-monitoreo-y-optimizacion-en-sistemas-solares/ 
 
