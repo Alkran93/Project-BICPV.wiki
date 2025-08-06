@@ -10,7 +10,7 @@ El MVP incluye:
 * Comparación gráfica entre ambas fachadas, incluyendo potencia vs irradiancia y temperaturas promedio.
 * Monitoreo del sistema de refrigeración, con visualización de temperatura del refrigerante, presión, caudal y temperatura del agua en el intercambiador.
 * Alertas automáticas por fallos en sensores o comportamiento anómalo del sistema de refrigeración.
-* Exportación de datos en formato CSV para análisis externo.
+* Exportación de datos en formato CSV o excel para análisis externo.
 * Generación de reportes básicos en PDF con gráficos seleccionados.
 * Almacenamiento estructurado en una base de datos relacional optimizada para consultas históricas.
 
