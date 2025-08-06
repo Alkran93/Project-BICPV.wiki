@@ -24,7 +24,7 @@ El **MVP** incluye:
 * **Entorno de uso:** Laboratorio controlado con acceso a red local, lo que garantiza condiciones estables de conectividad y operación.
 * **Peticiones esperadas al sistema:** Entre 1 y 5 peticiones por segundo en condiciones normales, principalmente para visualización de datos y actualización de gráficos.
 
-### 2.2 Requisitos no funcionales
+### 2.2 Requisitos No Funcionales
 
 | Categoría       | Requisito                                                                 |
 |-----------------|---------------------------------------------------------------------------|
