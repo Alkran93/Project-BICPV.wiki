@@ -21,6 +21,8 @@ Para resolver esta necesidad, se propone el desarrollo de un sistema de monitore
 
 Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comportamiento energético y térmico de las fachadas solares, validar sus * * diseños mediante simulaciones y pruebas experimentales, y avanzar hacia la implementación de soluciones urbanas más sostenibles. 
 
+
+
 ## 2. Personas y roles del equipo
 
 | Nombre                  | Correo institucional        | Rol en el proyecto         |
@@ -34,70 +36,22 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 ## 3. Público objetivo y contexto
 
 ### Público objetivo: 
-#### Usuarios del sistema (Grupo GRID - Universidad EAFIT) 
+
+### Usuarios del sistema (Grupo GRID - Universidad EAFIT): 
 
 * Investigadores y estudiantes que participan en proyectos de investigación sobre eficiencia energética y sistemas solares. 
+
 * Todos los usuarios tienen acceso a las mismas funcionalidades del sistema. 
+
 * Actividades comunes: 
   * Visualizar datos en tiempo real.
   * Analizar configuraciones de fachadas solares. 
   * Validar hipótesis y generar reportes.
   * Exportar información y generar gráficos personalizados. 
 
-### Contexto de interacción tecnológica: 
-#### Hardware involucrado: 
-
-* Sensores de temperatura, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada. 
-* Raspberry Pi 4 como unidad de adquisición y procesamiento local. 
-* Electroválvulas y actuadores para control de flujo en sistemas de refrigeración. 
-* Red local del laboratorio para comunicación interna. 
-
-#### Software involucrado: 
-
-* Sistema de monitoreo desarrollado como MVP. 
-* Base de datos PostgreSQL para almacenamiento estructurado. 
-* Dashboard web para visualización y análisis. 
-* Scripts de control y procesamiento de datos en Python. 
-
-### Diagrama de contexto:
-
-## URL: https://miro.com/app/board/uXjVJXObyi0=/
-
-<img src="https://github.com/user-attachments/assets/9daf70e3-505d-430e-928e-c400ee90cb91" />
-
 ## 4. Proceso de interacción
 
-# Descripción del Proceso de Interacción
-
-## Usuario del sistema
-Investigador o estudiante.
-
-## Acceso al sistema
-- El usuario abre la aplicación web desde un navegador conectado a la red local del laboratorio.
-- No se requiere autenticación.
-
-## Vista general de las fachadas
-- El sistema muestra un dashboard con todas las variables relevantes (temperatura, irradiancia, potencia, etc.) para ambas fachadas solares.
-- Esta vista permite una comparación rápida y general del estado actual de cada fachada.
-
-## Selección de fachada o módulo específico
-- El usuario puede seleccionar una fachada o módulo para ver datos más detallados.
-
-## Filtrado y análisis
-- El usuario puede aplicar filtros por fecha, variable o condición climática.
-- Se pueden identificar puntos críticos, anomalías o zonas con bajo rendimiento.
-
-## Visualización personalizada
-- El usuario puede generar gráficos personalizados (líneas, barras, mapas térmicos).
-- Puede comparar variables entre fachadas o entre módulos de una misma fachada.
-
-## Exportación de datos
-- El usuario puede descargar los datos en formatos como CSV o Excel.
-- También puede guardar visualizaciones para futuras consultas.
-
-## Consulta de historial
-- El sistema muestra registros de alertas, exportaciones y eventos relevantes.
-
+'Describir el flujo de uso del tablero de visualización. Incluir diagrama de flujo si aplica.'
 
 ## 5. Glosario de términos
 
