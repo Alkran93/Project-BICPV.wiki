@@ -53,12 +53,12 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ### Contexto de interacción tecnológica: 
 
-### Hardware involucrado: 
+  ### Hardware involucrado: 
 
-* Sensores de temperatura, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada. 
-* Raspberry Pi 4 como unidad de adquisición y procesamiento local. 
-* Electroválvulas y actuadores para control de flujo en sistemas de refrigeración. 
-* Red local del laboratorio para comunicación interna. 
+   * Sensores de temperatura, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada. 
+   * Raspberry Pi 4 como unidad de adquisición y procesamiento local. 
+   * Electroválvulas y actuadores para control de flujo en sistemas de refrigeración. 
+   * Red local del laboratorio para comunicación interna. 
 
 ### Software involucrado: 
 
