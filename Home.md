@@ -13,6 +13,6 @@
 
 ## 📌 Enlaces rápidos
 
-- Repositorio del proyecto: 
+- Repositorio del proyecto: https://github.com/Alkran93/Project-BICPV.git
 - Prototipo interactivo: https://www.figma.com/proto/I3dOoByTASN6JIqY9Wr5Yv/Monitoreo-fachadas-solares?page-id=0%3A1&node-id=5-78&viewport=40%2C71%2C0.67&t=LHgb3EW1AMYJUIWZ-1&scaling=min-zoom&content-scaling=fixed
 - Backlog completo: https://github.com/users/Alkran93/projects/3/views/1
