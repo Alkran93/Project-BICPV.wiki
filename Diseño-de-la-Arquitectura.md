@@ -6,7 +6,6 @@ El MVP incluye:
 - Visualización básica de datos a través de dashboards accesibles desde la red local, permitiendo una interpretación rápida y clara.
 - Comparación simultánea entre ambas configuraciones mediante gráficos conjuntos que faciliten el análisis comparativo.
 - Almacenamiento estructurado de los datos recolectados en una base de datos relacional, optimizada para consultas históricas y análisis posteriores.
-- Módulo de gestión de usuarios, con al menos dos perfiles definidos: administrador (con acceso completo) y consulta (con acceso limitado a visualización).
 - Integración con sensores organizados por fachada y tipo de variable medida, asegurando una arquitectura modular y escalable.
 
 
