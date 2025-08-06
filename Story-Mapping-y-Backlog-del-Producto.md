@@ -1,10 +1,14 @@
 ## 1. Story Mapping 
 
-[Insertar imagen o enlace al mapa de historias.]
+### URL: https://miro.com/app/board/uXjVJX2OJDM=/ 
+
+<img src="https://github.com/user-attachments/assets/190b7893-9295-4261-8bbf-8d013b4340dc" />
+
+***
 
 ## 2. Backlog del producto
 
-[Enlace al board de tareas. Incluir al menos 20 historias de usuario agrupadas en épicas.]
+### URL: https://github.com/users/Alkran93/projects/3/views/1
 
 ## 3. Sprint 1 Planning
 
