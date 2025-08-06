@@ -73,11 +73,11 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ### Uso del Sistema para investigadores del grupo GRID
 
-### A. Acceso al Sistema
+### 4.1 Acceso al Sistema
   * El usuario abre la aplicación web desde un navegador conectado a la red local del laboratorio.  
   * *No se requiere autenticación.**
 
-### B. Vista General de las Fachadas
+### 4.2 Vista General de las Fachadas
 
 - El sistema muestra un dashboard con todas las variables relevantes:
     * Temperatura  
@@ -86,12 +86,12 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
     * Entre otras...
 - Esta vista permite una comparación rápida y general del estado actual de cada fachada.
 
-### C. Selección de Fachada o Módulo Específico
+### 4.3 Selección de Fachada o Módulo Específico
 
 - El usuario puede seleccionar una fachada o un módulo individual.  
 - Al hacerlo, se accede a datos más detallados.
 
-### D. Filtrado y Análisis
+### 4.4 Filtrado y Análisis
 
 - El usuario puede aplicar filtros:
     - Fecha  
@@ -102,7 +102,7 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
     - Anomalías  
     - Zonas con bajo rendimiento
 
-### E. Visualización Personalizada
+### 4.5 Visualización Personalizada
 
 - El usuario puede generar gráficos personalizados:
   - Líneas  
@@ -112,13 +112,13 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
   - Entre fachadas  
   - Entre módulos de una misma fachada
 
-### F. Exportación de Datos
+### 4.6 Exportación de Datos
 
 - El usuario puede descargar los datos en formatos como:
   - CSV  
   - Excel
 
-### G. Consulta de Historial
+### 4.5 Consulta de Historial
 
 - El sistema muestra registros de:
   - Alertas  
