@@ -71,7 +71,7 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ## 4. Proceso de interacción
 
-### Uso del Sistema para Investigadores o Estudiantes
+### Uso del Sistema para investigadores del grupo GRID
 
 ### A. Acceso al Sistema
   * El usuario abre la aplicación web desde un navegador conectado a la red local del laboratorio.  
