@@ -1,4 +1,4 @@
-## 1. Descripción del problema y solución software
+## 1. Descripción del problema y solución software ⸜(｡˃ ᵕ ˂ )⸝♡
 El Grupo GRID de la Universidad EAFIT, dedicado a la investigación en eficiencia energética y tecnologías solares, está desarrollando un sistema de fachadas solares fotovoltaicas con concentración integrada (BICPV). Como parte de este proyecto, se busca comparar el desempeño de dos fachadas con diferentes configuraciones: una equipada con sistema de refrigeración activa y otra sin él. Para lograrlo, se requiere monitorear variables térmicas, ambientales y eléctricas en tiempo real. 
 
 Actualmente, el grupo no cuenta con una herramienta digital que permita visualizar, analizar y comparar de forma simultánea los datos recolectados por los sensores instalados en ambas fachadas. Esta carencia limita la validación experimental, el análisis de eficiencia energética y la toma de decisiones para optimizar el diseño de las fachadas solares en entornos urbanos. 
