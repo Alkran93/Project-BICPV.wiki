@@ -1,7 +1,7 @@
 ## 1. Alcance del MVP 
 Desarrollar una plataforma de monitoreo en tiempo real que permita evaluar y comparar el rendimiento de dos configuraciones de fachadas solares fotovoltaicas: una equipada con sistema de refrigeración activa y otra sin él. Esta herramienta está orientada a facilitar la recolección, almacenamiento estructurado, visualización y análisis de variables clave —como temperatura superficial, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada con el fin de estudiar su comportamiento energético, térmico y ambiental en condiciones controladas de laboratorio.
 
-El MVP incluye:
+El **MVP** incluye:
 * Pantalla principal sin login, con visualización inmediata del estado actual de ambas fachadas.
 * Visualización general comparativa de ambas fachadas, mostrando variables clave como temperatura superficial, irradiancia solar, velocidad del viento, humedad relativa y potencia generada.
 * Navegación por filtros, que permite seleccionar una fachada específica para explorar sus datos individuales.
