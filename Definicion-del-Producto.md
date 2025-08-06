@@ -44,14 +44,10 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 * Todos los usuarios tienen acceso a las mismas funcionalidades del sistema. 
 
 * Actividades comunes: 
-
-      Visualizar datos en tiempo real.`
-
-      Analizar configuraciones de fachadas solares. `
-
-      Validar hipótesis y generar reportes`.
-
-      Exportar información y generar gráficos personalizados. 
+  * Visualizar datos en tiempo real.
+  * Analizar configuraciones de fachadas solares. 
+  * Validar hipótesis y generar reportes.
+  * Exportar información y generar gráficos personalizados. 
 
 ## 4. Proceso de interacción
 
