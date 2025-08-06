@@ -10,6 +10,8 @@ URL: https://miro.com/app/board/uXjVJX2OJDM=/
 
 URL: https://github.com/users/Alkran93/projects/3/views/1
 
+***
+
 ## 3. Sprint 1 Planning
 
 URL: https://github.com/users/Alkran93/projects/3/views/1?filterQuery=label%3A%22Sprint+1%22
