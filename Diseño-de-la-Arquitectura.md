@@ -23,7 +23,6 @@ El **MVP** incluye:
 * **Volumen estimado de datos:** Miles de registros diarios, dependiendo del número de sensores activos y la frecuencia de muestreo.
 * **Entorno de uso:** Laboratorio controlado con acceso a red local, lo que garantiza condiciones estables de conectividad y operación.
 * **Peticiones esperadas al sistema:** Entre 1 y 5 peticiones por segundo en condiciones normales, principalmente para visualización de datos y actualización de gráficos.
-* **Escenarios de uso:** Visualización en tiempo real, análisis comparativo, exportación de datos y generación de reportes, sin necesidad de conexión a internet ni autenticación de usuarios.
 
 ### 2.2 Requisitos no funcionales
 
