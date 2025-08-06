@@ -4,7 +4,7 @@
 
 ## 2. Exploración de antecedentes
 
-# 1. IAMMETER Cloud 
+###  1. IAMMETER Cloud 
 
 URL: https://es.iammeter.com/applications/solar-pv-system-monitoring 
 
@@ -16,7 +16,7 @@ IAMMETER está orientado principalmente al monitoreo energético comercial y res
 <img src="https://github.com/user-attachments/assets/58bc3fc6-ae63-424d-9cb8-f54c3dbd5aa5" />
 <img src="https://github.com/user-attachments/assets/99124c5c-29c3-45a8-9c0b-fab75ea6b0a9" />
 
-# 2. SolarEdge Monitoring Platform 
+###  2. SolarEdge Monitoring Platform 
 
 URL: https://www.solaredge.com/es/products/software-tools/monitoring-platform 
 
@@ -27,7 +27,7 @@ SolarEdge está diseñado para la gestión de grandes instalaciones solares come
 
 <img src="https://github.com/user-attachments/assets/8584c2d6-64df-4cd6-a046-56946fe571f3" />
 
-# 3. APsystems EMA 
+###  3. APsystems EMA 
 
 URL: https://latam.apsystems.com/apsystems-ema-monitoreo-y-optimizacion-en-sistemas-solares/ 
 
