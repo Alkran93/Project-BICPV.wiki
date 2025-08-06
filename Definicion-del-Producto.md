@@ -39,7 +39,7 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ### Público objetivo: 
 
-### Usuarios del sistema (Grupo GRID - Universidad EAFIT): 
+#### Usuarios del sistema (Grupo GRID - Universidad EAFIT): 
 
 * Investigadores y estudiantes que participan en proyectos de investigación sobre eficiencia energética y sistemas solares. 
 
@@ -51,7 +51,7 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
   * Validar hipótesis y generar reportes.
   * Exportar información y generar gráficos personalizados. 
 
-### Contexto de interacción tecnológica: 
+#### Contexto de interacción tecnológica: 
 
   ### Hardware involucrado: 
 
