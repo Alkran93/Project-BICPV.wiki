@@ -49,56 +49,54 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ## 4. Proceso de interacción
 
-## Uso del Sistema para Investigadores o Estudiantes
+### Uso del Sistema para Investigadores o Estudiantes
 
-## Acceso al Sistema
+### 1. Acceso al Sistema
+  * El usuario abre la aplicación web desde un navegador conectado a la red local del laboratorio.  
+  * *No se requiere autenticación.**
 
-- El usuario abre la aplicación web desde un navegador conectado a la red local del laboratorio.  
-- **No se requiere autenticación.**
+### 2. Vista General de las Fachadas
 
-## Vista General de las Fachadas
+- El sistema muestra un dashboard con todas las variables relevantes:
+    * Temperatura  
+    * Irradiancia  
+    * Potencia  
+    * Entre otras...
+- Esta vista permite una comparación rápida y general del estado actual de cada fachada.
 
-- El sistema muestra un **dashboard** con todas las variables relevantes:
-  - Temperatura  
-  - Irradiancia  
-  - Potencia  
-  - Entre otras...
-- Permite una **comparación rápida y general** del estado actual de cada fachada solar.
-
-## Selección de Fachada o Módulo Específico
+### 3. Selección de Fachada o Módulo Específico
 
 - El usuario puede seleccionar una fachada o un módulo individual.  
-- Al hacerlo, se accede a **datos más detallados**.
+- Al hacerlo, se accede a datos más detallados.
 
-## Filtrado y Análisis
+### 4. Filtrado y Análisis
 
-- Posibilidad de aplicar **filtros** por:
-  - Fecha  
-  - Variable  
-  - Condición climática
-- Permite identificar:
-  - Puntos críticos  
-  - Anomalías  
-  - Zonas con bajo rendimiento
+- El usuario puede aplicar filtros:
+    - Fecha  
+    - Variable  
+    - Condición climática
+- Se pueden identificar:
+    - Puntos críticos  
+    - Anomalías  
+    - Zonas con bajo rendimiento
 
-## Visualización Personalizada
+### 5. Visualización Personalizada
 
-- El usuario puede generar **gráficos personalizados**:
+- El usuario puede generar gráficos personalizados:
   - Líneas  
   - Barras  
-  - Mapas térmicos
+ 
 - Se pueden comparar variables:
   - Entre fachadas  
   - Entre módulos de una misma fachada
 
-## Exportación de Datos
+### 6. Exportación de Datos
 
-- Descarga de datos en formatos como:
+- El usuario puede descargar los datos en formatos como:
   - CSV  
   - Excel
-- Posibilidad de **guardar visualizaciones** para consultas futuras.
 
-## Consulta de Historial
+### 7. Consulta de Historial
 
 - El sistema muestra registros de:
   - Alertas  
