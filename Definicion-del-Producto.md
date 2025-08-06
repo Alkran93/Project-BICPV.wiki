@@ -1,4 +1,4 @@
-## 1. Descripción del problema y solución software ⸜(｡˃ ᵕ ˂ )⸝♡
+## 1. Descripción del problema y solución software
 El Grupo GRID de la Universidad EAFIT, dedicado a la investigación en eficiencia energética y tecnologías solares, está desarrollando un sistema de fachadas solares fotovoltaicas con concentración integrada (BICPV). Como parte de este proyecto, se busca comparar el desempeño de dos fachadas con diferentes configuraciones: una equipada con sistema de refrigeración activa y otra sin él. Para lograrlo, se requiere monitorear variables térmicas, ambientales y eléctricas en tiempo real. 
 
 Actualmente, el grupo no cuenta con una herramienta digital que permita visualizar, analizar y comparar de forma simultánea los datos recolectados por los sensores instalados en ambas fachadas. Esta carencia limita la validación experimental, el análisis de eficiencia energética y la toma de decisiones para optimizar el diseño de las fachadas solares en entornos urbanos. 
@@ -51,11 +51,11 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ### Uso del Sistema para Investigadores o Estudiantes
 
-### 1. Acceso al Sistema
+### A. Acceso al Sistema
   * El usuario abre la aplicación web desde un navegador conectado a la red local del laboratorio.  
   * *No se requiere autenticación.**
 
-### 2. Vista General de las Fachadas
+### B. Vista General de las Fachadas
 
 - El sistema muestra un dashboard con todas las variables relevantes:
     * Temperatura  
@@ -64,12 +64,12 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
     * Entre otras...
 - Esta vista permite una comparación rápida y general del estado actual de cada fachada.
 
-### 3. Selección de Fachada o Módulo Específico
+### C. Selección de Fachada o Módulo Específico
 
 - El usuario puede seleccionar una fachada o un módulo individual.  
 - Al hacerlo, se accede a datos más detallados.
 
-### 4. Filtrado y Análisis
+### D. Filtrado y Análisis
 
 - El usuario puede aplicar filtros:
     - Fecha  
@@ -80,7 +80,7 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
     - Anomalías  
     - Zonas con bajo rendimiento
 
-### 5. Visualización Personalizada
+### E. Visualización Personalizada
 
 - El usuario puede generar gráficos personalizados:
   - Líneas  
@@ -90,13 +90,13 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
   - Entre fachadas  
   - Entre módulos de una misma fachada
 
-### 6. Exportación de Datos
+### F. Exportación de Datos
 
 - El usuario puede descargar los datos en formatos como:
   - CSV  
   - Excel
 
-### 7. Consulta de Historial
+### G. Consulta de Historial
 
 - El sistema muestra registros de:
   - Alertas  
