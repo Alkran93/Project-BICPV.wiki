@@ -48,29 +48,23 @@ El MVP incluye:
 
 ## 4. Componentes y tecnologías
 
-Módulo de adquisición de datos: Recoge en tiempo real los datos enviados por sensores ubicados en ambas fachadas (con y sin refrigeración). Este módulo está implementado mediante microcontroladores que envían la información a través de MQTT a un Data Ingestor Service.
-Tecnologías sugeridas: Microcontrolador (e.g., ESP32), protocolo MQTT, Node-RED o servicio personalizado en Python.
+## 🧩 Descripción de los Componentes del Sistema
 
-Servicio de ingestión de datos (Data Ingestor): Actúa como receptor central de los datos enviados por los sensores. Se encarga de validar, formatear y enviar los datos a la base de datos y al backend para visualización.
-Tecnologías sugeridas: Python (FastAPI), MQTT Broker (e.g., Mosquitto), WebSocket.
+Cada componente cumple una función específica dentro del sistema y se comunica con otros a través de interfaces bien definidas. La arquitectura está diseñada para ser modular, escalable y operativa en un entorno de laboratorio con red local.
 
-Base de datos: Almacena de forma estructurada las lecturas sensoriales. Se optimiza para consultas históricas y visualización en tiempo real. Se compone de dos partes: una base de datos temporal para series de tiempo y una caché para respuestas rápidas.
-Tecnologías sugeridas: PostgreSQL + TimescaleDB, Redis.
+| Componente                  | Descripción                                                                 | Tecnologías Asociadas                          |
+|----------------------------|-----------------------------------------------------------------------------|------------------------------------------------|
+| Interfaz Web (Frontend)    | Muestra la vista principal con ambas fachadas, permite aplicar filtros para visualizar datos específicos y navegar entre gráficos. | React.js + TypeScript, Material-UI             |
+| Módulo de Visualización    | Genera gráficos de líneas, barras y comparativos para interpretar variables térmicas, ambientales y energéticas. | D3.js o Chart.js                               |
+| Backend API                | Expone servicios REST y WebSockets para enviar datos al frontend en tiempo real, manejar alertas y controlar el sistema de refrigeración. | FastAPI, WebSockets                            |
+| Base de Datos              | Almacena los datos recolectados por los sensores, organizados por fachada, tipo de variable y timestamp. Optimizada para consultas históricas. | TimescaleDB                                    |
+| Cache de Datos             | Mejora el rendimiento en la visualización en tiempo real, almacenando temporalmente los datos más recientes. | Redis                                          |
+| Sistema de Recolección     | Recibe datos desde sensores físicos instalados en ambas fachadas. Los sensores están organizados por tipo de variable (temperatura, presión, irradiancia, etc.). | Sensores físicos + protocolo MQTT/HTTP         |
+| Módulo de Exportación      | Permite descargar datos en formato CSV y generar reportes en PDF con gráficos seleccionados. | Python (pandas, matplotlib, reportlab)         |
+| Módulo de Alertas          | Detecta fallos en sensores o comportamiento anómalo del sistema de refrigeración y genera alertas automáticas en la interfaz. | FastAPI + lógica de negocio + WebSockets       |
+| Control del Sistema        | Permite encender o apagar el sistema de refrigeración desde la interfaz web. | FastAPI + GPIO/relés (según hardware disponible) |
+| Infraestructura            | Contenedores y orquestación para desplegar el sistema de forma modular y escalable dentro del laboratorio. | Docker, Kubernetes, red local (sin cloud)      |
 
-Backend del sistema: Orquesta la lógica de negocio. Recibe las peticiones del frontend, consulta la base de datos, aplica reglas y devuelve los resultados. Además, gestiona la autenticación y autorización.
-Tecnologías sugeridas: FastAPI (Python), WebSocket, OAuth 2.0 (Auth0 o Keycloak).
-
-Frontend (interfaz de usuario): Dashboards interactivos y responsivos que permiten la visualización comparativa de variables de ambas fachadas. Soporta filtros, descarga de datos y actualizaciones en tiempo real.
-Tecnologías sugeridas: React.js con TypeScript, D3.js o Chart.js, Material-UI.
-
-Módulo de exportación de datos: Permite al usuario descargar las series de datos (según su rol de acceso) en formatos como CSV o Excel. Puede ser invocado desde la interfaz o por API.
-Tecnologías sugeridas: Pandas (Python), o bibliotecas de frontend.
-
-Sistema de autenticación y gestión de usuarios: Controla los accesos al sistema mediante autenticación segura y roles diferenciados. Se define al menos dos perfiles: Administrador (gestión total) y Consulta (solo lectura).
-Tecnologías sugeridas: OAuth 2.0, Auth0 / Keycloak, cifrado TLS.
-
-Infraestructura y despliegue: El sistema está contenedorizado con Docker para facilitar el desarrollo y despliegue. Kubernetes gestiona la orquestación y escalabilidad. Puede ser hospedado en AWS o GCP. Se contempla CI/CD.
-Tecnologías sugeridas: Docker, Kubernetes, AWS/GCP, GitHub Actions (para CI/CD), tests automatizados.
 
 ***
 
