@@ -47,9 +47,6 @@ El MVP incluye:
 ***
 
 ## 4. Componentes y tecnologías
-
-## 🧩 Descripción de los Componentes del Sistema
-
 Cada componente cumple una función específica dentro del sistema y se comunica con otros a través de interfaces bien definidas. La arquitectura está diseñada para ser modular, escalable y operativa en un entorno de laboratorio con red local.
 
 | Componente                  | Descripción                                                                 | Tecnologías Asociadas                          |
