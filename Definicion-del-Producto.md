@@ -9,7 +9,7 @@ Para resolver esta necesidad, se propone el desarrollo de un sistema de monitore
 
 - Almacenamiento estructurado en una base de datos PostgreSQL, con capacidad de escalabilidad para nuevos sensores. 
 
-- Dashboards interactivos accesibles desde red local, que permiten visualizar y comparar simultáneamente el desempeño de ambas fachadas. 
+- La applicación web va a estar desplegadas en la nube, lo que permite visualizar y comparar simultáneamente el desempeño de ambas fachadas accediendo desde cualquier dispositivo o ubiación grafica. 
 
 - Exportación de datos en formatos como CSV o Excel para facilitar el análisis externo. 
 
@@ -58,7 +58,7 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
    * Sensores de temperatura, presión, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada. 
    * Raspberry Pi 4 como unidad de adquisición y procesamiento local. 
    * Electroválvulas y actuadores para control de flujo en sistemas de refrigeración. 
-   * Red local. 
+   * Desplegado en nube. 
 
   #### 3.2.2 Software involucrado: 
 
@@ -74,7 +74,7 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 ### 4.1 Uso del Sistema para investigadores del grupo GRID
 
 #### 4.1.1 Acceso al Sistema
-  * El usuario abre la aplicación web desde un navegador conectado a la red. 
+  * El usuario accede la aplicación web desde un navegador conectado a la red. 
   
   * *No se requiere autenticación.**
 
