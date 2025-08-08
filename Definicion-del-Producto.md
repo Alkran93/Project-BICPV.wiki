@@ -74,7 +74,8 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 ### 4.1 Uso del Sistema para investigadores del grupo GRID
 
 #### 4.1.1 Acceso al Sistema
-  * El usuario abre la aplicación web desde un navegador conectado a la red local del laboratorio.  
+  * El usuario abre la aplicación web desde un navegador conectado a la red. 
+  
   * *No se requiere autenticación.**
 
 #### 4.1.2 Vista General de las Fachadas
