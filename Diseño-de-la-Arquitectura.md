@@ -71,6 +71,4 @@ Cada componente cumple una función específica dentro del sistema y se comunica
 
 URL: https://app.diagrams.net/?splash=0#G1s-Mvva41kUtYDN6q2Ivv6LrFVGy6gV8a#%7B%22pageId%22%3A%22gCUBmw7At07wZ-hH-eyO%22%7D
 
-### 5.2 Diagrama Funcional
-
-URL: https://app.diagrams.net/?splash=0#G1YoAHiZj91-0m7ndCQvsP7XmwGrskO8NX#%7B%22pageId%22%3A%22e7e014a7-5840-1c2e-5031-d8a46d1fe8dd%22%7D
+### 5.2 c
