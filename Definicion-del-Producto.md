@@ -126,7 +126,7 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
   - Exportaciones  
   - Eventos relevantes
 
-URL: https://drive.google.com/drive/folders/1L-ZqytmytTeM7FmujYWXjoPy2iBXmh_2?usp=sharing%0A
+### URL del Diagrama: https://drive.google.com/drive/folders/1L-ZqytmytTeM7FmujYWXjoPy2iBXmh_2?usp=sharing%0A
 
 ***
 
