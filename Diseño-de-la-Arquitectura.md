@@ -41,7 +41,7 @@ El **MVP** incluye:
 
 ## 3. Modelado del dominio
 
-[Insertar diagrama de entidades.]
+Diagrama de Clases: https://app.diagrams.net/?splash=0#G1LbtpcK6JJb_3TQNdIqq4CxNk3T3bS6gH#%7B%22pageId%22%3A%22C5RBs43oDa-KdzZeNtuy%22%7D
 
 ***
 
@@ -65,6 +65,12 @@ Cada componente cumple una función específica dentro del sistema y se comunica
 
 ***
 
-## 5. Diagrama de componentes
+## 5. Diagrama de componentes del sistema
 
-[Insertar imagen del diagrama.]
+### 5.1 Diagrama de componentes
+
+URL: https://app.diagrams.net/?splash=0#G1s-Mvva41kUtYDN6q2Ivv6LrFVGy6gV8a#%7B%22pageId%22%3A%22gCUBmw7At07wZ-hH-eyO%22%7D
+
+### 5.2 Diagrama Funcional
+
+URL: https://app.diagrams.net/?splash=0#G1YoAHiZj91-0m7ndCQvsP7XmwGrskO8NX#%7B%22pageId%22%3A%22e7e014a7-5840-1c2e-5031-d8a46d1fe8dd%22%7D
