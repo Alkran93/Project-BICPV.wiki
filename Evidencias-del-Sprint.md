@@ -2,6 +2,7 @@
 ## Sprin 0: 
 ### Reunion 1: Se hizo la primera reunion de acercamiento y contexto de la problematica
 ![PHOTO-2025-07-29-14-23-19](https://github.com/user-attachments/assets/bc7d532f-6bbe-438a-9287-0045d35bbaef)
+
 ### Reunión 2: Se presentó la primera idea de los mockups, se resolvieron dudas sobre el proyecto y se recibió retroalimentación
 <img src="https://github.com/user-attachments/assets/13d786c4-ac62-4e3f-8449-1844a658663d" />
 
@@ -11,6 +12,7 @@
 ## Sprint 0
 ### 1.1 Planeación: Se organizaron las actividades y se repartieron las tareas
 <img src="https://github.com/user-attachments/assets/28c64e12-581c-4e6c-8658-c263f33d296f" />
+
 ### 1.2 Planeación: Se evaluó el progreso de cada uno de los integrantes y se discutieron algunos temas importantes
 <img src="https://github.com/user-attachments/assets/242d0446-a539-41d0-9696-7f285e7d132e" />
 
