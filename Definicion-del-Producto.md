@@ -71,6 +71,8 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
 
 ## 4. Proceso de interacción
 
+### URL del Diagrama: https://drive.google.com/drive/folders/1L-ZqytmytTeM7FmujYWXjoPy2iBXmh_2?usp=sharing%0A
+
 ### 4.1 Uso del Sistema para investigadores del grupo GRID
 
 #### 4.1.1 Acceso al Sistema
@@ -125,8 +127,6 @@ Este sistema permitirá al Grupo GRID realizar un seguimiento detallado del comp
   - Alertas  
   - Exportaciones  
   - Eventos relevantes
-
-### URL del Diagrama: https://drive.google.com/drive/folders/1L-ZqytmytTeM7FmujYWXjoPy2iBXmh_2?usp=sharing%0A
 
 ***
 
