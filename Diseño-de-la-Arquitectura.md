@@ -67,8 +67,6 @@ Cada componente cumple una función específica dentro del sistema y se comunica
 
 ## 5. Diagrama de componentes del sistema
 
-### 5.1 Diagrama de componentes
-
 URL: https://app.diagrams.net/?splash=0#G1s-Mvva41kUtYDN6q2Ivv6LrFVGy6gV8a#%7B%22pageId%22%3A%22gCUBmw7At07wZ-hH-eyO%22%7D
 
-### 5.2 c
+
