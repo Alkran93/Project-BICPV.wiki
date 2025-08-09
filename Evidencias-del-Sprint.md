@@ -1,8 +1,9 @@
 #  🔹 Reuniones con el Cliente
-## Sprint 0: Se hizo la primera reunion de acercamiento y contexto de la problematica.
+## Sprin 0: 
+### Reunion 1: Se hizo la primera reunion de acercamiento y contexto de la problematica
 ![PHOTO-2025-07-29-14-23-19](https://github.com/user-attachments/assets/bc7d532f-6bbe-438a-9287-0045d35bbaef)
+### Reunión 2: Se presentó la primera idea de los mockups, se resolvieron dudas sobre el proyecto y se recibió retroalimentación
 <img src="https://github.com/user-attachments/assets/13d786c4-ac62-4e3f-8449-1844a658663d" />
-
 
 ***
 
