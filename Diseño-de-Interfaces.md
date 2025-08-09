@@ -15,31 +15,30 @@ Las modificaciones que se realizaron al prototipo fueron:
 1. Mejor definición de los datos de la temperatura durante el ciclo de refrigeración
 
 En el diagrama de la fachada solar refrigerante tenía muchos datos que eran iguales, se simplificó más el diseño a los datos más relevantes
-<img width="1706" height="719" alt="image" src="https://github.com/user-attachments/assets/31823dc6-309d-47dc-953c-3c209ff5e5c1" />
+<img src="https://github.com/user-attachments/assets/31823dc6-309d-47dc-953c-3c209ff5e5c1" />
 
 2. Cambiar la etiqueta “temperatura” a “Temperatura ambiente”
 
-<img width="429" height="348" alt="image" src="https://github.com/user-attachments/assets/83972a2a-9f8a-4fa3-9fea-4125fda4997c" />
+<img src="https://github.com/user-attachments/assets/83972a2a-9f8a-4fa3-9fea-4125fda4997c" />
 
 
 3. Modificar la visualización del panel sin refrigerar
 
-<img width="1555" height="734" alt="image" src="https://github.com/user-attachments/assets/df2d9f30-2391-4147-ad6a-e4115e4b7fef" />
+<img src="https://github.com/user-attachments/assets/df2d9f30-2391-4147-ad6a-e4115e4b7fef" />
 
 4. Letrero que indique que las dos fachadas están funcionando
 
 Se agregó un icono verde para indicar cuando una fachada está funcionando correctamente
 
-<img width="986" height="765" alt="image" src="https://github.com/user-attachments/assets/0c6b3dc5-ec34-4617-8e9c-7d5bc2c22917" />
+<img src="https://github.com/user-attachments/assets/0c6b3dc5-ec34-4617-8e9c-7d5bc2c22917" />
 
 5. Comparar datos de los sensores de ambas fachadas
 
 Se agregó un apartado en la navbar para cambiar la visualización de los paneles a ver la temperatura de los sensores en cada uno de estos y volver a poner la de los paneles si desea 
 
-<img width="1790" height="916" alt="image" src="https://github.com/user-attachments/assets/d7c6d1f0-4041-49eb-9823-677f7ec57eaa" />
+<img src="https://github.com/user-attachments/assets/d7c6d1f0-4041-49eb-9823-677f7ec57eaa" />
 
-<img width="1802" height="911" alt="image" src="https://github.com/user-attachments/assets/39c716d8-4966-4d4f-9f93-c52930b31e9c" />
-
+<img src="https://github.com/user-attachments/assets/39c716d8-4966-4d4f-9f93-c52930b31e9c" />
 
 ### Video del prototipo final
 
