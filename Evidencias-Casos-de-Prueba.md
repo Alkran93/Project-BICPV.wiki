@@ -92,4 +92,12 @@
 
 **Casos de prueba**  
 - **CP1**: Verificar que el gráfico muestre los promedios de ambas fachadas correctamente en el mismo eje temporal.  
-- **CP2**: Validar que el gráfico se actualic
+- **CP2**: Validar que el gráfico se actualice.
+
+<img width="1366" height="368" alt="Graphics 5" src="https://github.com/user-attachments/assets/5b98545d-ec2b-4f65-baa5-17c1a47dae79" />
+<img width="1366" height="368" alt="Graphics 6" src="https://github.com/user-attachments/assets/1ff8857a-da83-495c-95d4-d28a76e4da48" />
+<img width="1366" height="368" alt="Graphics" src="https://github.com/user-attachments/assets/7d8e12a1-de33-4bd0-ae40-6a6922e24a1d" />
+<img width="1366" height="368" alt="Graphics 2" src="https://github.com/user-attachments/assets/56d93bb9-db38-4653-9014-0113f8c53857" />
+
+<img width="1366" height="368" alt="Graphics 3" src="https://github.com/user-attachments/assets/2c98e2d1-0726-4f30-b437-80f996ae4fe0" />
+<img width="1366" height="368" alt="Graphics 4" src="https://github.com/user-attachments/assets/d988eeb8-85cb-4b82-824b-b01285ac988b" />
