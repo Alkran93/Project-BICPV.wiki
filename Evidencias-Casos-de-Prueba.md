@@ -6,8 +6,10 @@
 * Entonces debo poder ver la vista general de ambas fachadas con sus respectivos datos clave (temperatura, potencia generada, irradiancia) para compararlas visualmente.  
 
 **Casos de prueba**  
-- **CP1**: Verificar que al acceder al dashboard se visualicen correctamente los datos de ambas fachadas.  
+- **CP1**: Verificar que al acceder al dashboard se visualicen correctamente los datos de ambas fachadas.
+  
 - **CP2**: Validar que las tres variables clave (temperatura promedio, potencia, irradiancia) se muestran por cada fachada.  
+
 - **CP3**: Comprobar que la información se actualiza en tiempo real sin necesidad de recargar la página.
 
 ---
@@ -47,8 +49,10 @@
 * Entonces debo ver el promedio de temperatura de cada panel de la fachada, calculado en base a los datos de los sensores correspondientes.  
 
 **Casos de prueba**  
-- **CP1**: Verificar que el promedio de temperatura se muestra correctamente por cada panel de la fachada sin refrigeración.  
-- **CP2**: Validar que solo se muestren los paneles de la fachada sin refrigeración.  
+- **CP1**: Verificar que el promedio de temperatura se muestra correctamente por cada panel de la fachada sin refrigeración.
+  
+- **CP2**: Validar que solo se muestren los paneles de la fachada sin refrigeración. 
+ 
 - **CP3**: Comprobar que los datos se actualicen con la frecuencia establecida (por ejemplo, cada 5 minutos).  
 - **CP4**: Asegurar que el promedio esté expresado en grados Celsius con dos decimales.
 
