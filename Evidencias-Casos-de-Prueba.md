@@ -12,6 +12,7 @@
 
 - **CP3**: Comprobar que la información se actualiza en tiempo real sin necesidad de recargar la página.
 
+**Evidencia**  
 <img width="1366" height="368" alt="Main Page" src="https://github.com/user-attachments/assets/29071c5b-c449-4bd5-aa78-4fcebe0631c4" />
 ---
 
@@ -25,6 +26,8 @@
 **Casos de prueba**  
 - **CP1**: Verificar que el selector de fachada funcione correctamente al permitir cambiar entre fachada con y sin refrigeración.  
 - **CP2**: Validar que los datos se actualicen correctamente cuando se cambie la selección de la fachada.
+
+**Evidencia**
 <img width="1366" height="368" alt="Fachada Selected Loading" src="https://github.com/user-attachments/assets/2ed6c94c-459b-4f59-b348-f82efe384bff" />
 
 ---
@@ -41,6 +44,7 @@
 - **CP2**: Validar que el promedio de temperatura por panel se muestre correctamente.  
 - **CP3**: Comprobar que los datos se actualicen en tiempo real.
 
+**Evidencia**
 <img width="1365" height="368" alt="Fachada Selected" src="https://github.com/user-attachments/assets/026068d4-f9ac-486c-b65b-7c2a15e718ca" />
 
 ---
@@ -60,8 +64,7 @@
 - **CP3**: Comprobar que los datos se actualicen con la frecuencia establecida (por ejemplo, cada 5 minutos).  
 - **CP4**: Asegurar que el promedio esté expresado en grados Celsius con dos decimales.
 
-<img width="1366" height="368" alt="Fachada Selected 2" src="https://github.com/user-attachments/assets/b84aa97f-e3f8-498c-b9c9-f383625ec351" />
-
+**Evidencia**
 <img width="1366" height="368" alt="Selected Sensor" src="https://github.com/user-attachments/assets/fb5d87da-2c85-48a0-b6f7-d17bcb1befb8" />
 
 
@@ -78,6 +81,7 @@
 - **CP1**: Verificar que se muestren las 4 variables ambientales (irradiancia, velocidad del viento, temperatura y humedad) en tiempo real.  
 - **CP2**: Validar que los datos se actualicen correctamente sin retrasos.
 
+**Evidencia**
 ![Fachada Selected](https://github.com/user-attachments/assets/d29e8e35-f5bd-401b-a4d9-fdf58b8b194e)
 
 
@@ -94,10 +98,5 @@
 - **CP1**: Verificar que el gráfico muestre los promedios de ambas fachadas correctamente en el mismo eje temporal.  
 - **CP2**: Validar que el gráfico se actualice.
 
-<img width="1366" height="368" alt="Graphics 5" src="https://github.com/user-attachments/assets/5b98545d-ec2b-4f65-baa5-17c1a47dae79" />
-<img width="1366" height="368" alt="Graphics 6" src="https://github.com/user-attachments/assets/1ff8857a-da83-495c-95d4-d28a76e4da48" />
-<img width="1366" height="368" alt="Graphics" src="https://github.com/user-attachments/assets/7d8e12a1-de33-4bd0-ae40-6a6922e24a1d" />
-<img width="1366" height="368" alt="Graphics 2" src="https://github.com/user-attachments/assets/56d93bb9-db38-4653-9014-0113f8c53857" />
-
-<img width="1366" height="368" alt="Graphics 3" src="https://github.com/user-attachments/assets/2c98e2d1-0726-4f30-b437-80f996ae4fe0" />
-<img width="1366" height="368" alt="Graphics 4" src="https://github.com/user-attachments/assets/d988eeb8-85cb-4b82-824b-b01285ac988b" />
+**Evidencia**
+<img width="1366" height="368" alt="Graphics" src="https://github.com/user-attachments/assets/8e8f8975-0af4-47de-b6df-0a4ebed422a4" />
