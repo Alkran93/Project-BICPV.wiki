@@ -16,7 +16,9 @@
 **Evidencia**  
 
 <img src="https://github.com/user-attachments/assets/29071c5b-c449-4bd5-aa78-4fcebe0631c4" />
----
+
+***
+
 
 ## 2. HU2 - Datos Específicos de Cada Fachada
 
@@ -32,7 +34,9 @@
 **Evidencia**
 <img width="1366" height="368" alt="Fachada Selected Loading" src="https://github.com/user-attachments/assets/2ed6c94c-459b-4f59-b348-f82efe384bff" />
 
----
+
+***
+
 
 ## 3. HU3 - Temperatura de los 15 Sensores en la Fachada Sin Refrigeración
 
@@ -49,7 +53,9 @@
 **Evidencia**
 <img width="1365" height="368" alt="Fachada Selected" src="https://github.com/user-attachments/assets/026068d4-f9ac-486c-b65b-7c2a15e718ca" />
 
----
+
+***
+
 
 ## 4. HU4 - Promedio de Temperatura por Panel en la Fachada Sin Refrigeración
 
@@ -69,8 +75,8 @@
 **Evidencia**
 <img width="1366" height="368" alt="Selected Sensor" src="https://github.com/user-attachments/assets/fb5d87da-2c85-48a0-b6f7-d17bcb1befb8" />
 
+***
 
----
 
 ## 5. HU5 - Visualización de Variables Ambientales
 
@@ -86,7 +92,8 @@
 **Evidencia**
 ![Fachada Selected](https://github.com/user-attachments/assets/d29e8e35-f5bd-401b-a4d9-fdf58b8b194e)
 
----
+***
+
 
 ## 6. HU8 - Gráfica de Promedios de Temperaturas
 
