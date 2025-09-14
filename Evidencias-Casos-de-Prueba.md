@@ -109,4 +109,4 @@
 - **CP2**: Validar que el gráfico se actualice.
 
 ### **6.3 Evidencia**
-<img src="https://github.com/user-attachments/assets/8e8f8975-0af4-47de-b6df-0a4ebed422a4" />
+![H6](https://github.com/user-attachments/assets/98b55e4d-10e1-4560-b200-baf8aa0835ca)
