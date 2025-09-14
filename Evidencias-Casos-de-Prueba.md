@@ -110,3 +110,16 @@
 
 ### **6.3 Evidencia**
 ![H6](https://github.com/user-attachments/assets/98b55e4d-10e1-4560-b200-baf8aa0835ca)
+
+## 7. HU20 - Consultar el estado de los sensores.
+
+### **7.1 Criterios de Aceptación**  
+* Dada la existencia de múltiples sensores instalados en las fachadas solares,
+* Cuando accedo al dashboard de sensores,
+* Entonces debo ver el estado de cada sensor (activo/inactivo), y en caso de fallos o desconexiones, recibir una alerta indicándolo claramente.
+
+### **7.2 Casos de prueba**
+- **CP1**: Verificar que el estado de los sensores (activo/inactivo) se muestre correctamente en el dashboard. 
+- **CP2**: Validar que se muestren alertas en caso de fallos o desconexiones de los sensores. 
+
+### **7.3 Evidencia**
