@@ -8,6 +8,7 @@
 - Diseño de la Arquitectura
 - Diseño de Interfaces
 - Evidencias del Sprint
+- Esquema del Plan de Negocio
 
 ---
 
