@@ -15,7 +15,8 @@
 
 ### **1.3 Evidencia**  
 
-<img src="https://github.com/user-attachments/assets/29071c5b-c449-4bd5-aa78-4fcebe0631c4" />
+![H1](https://github.com/user-attachments/assets/3cb9ab0a-6b10-4e50-bc1b-b85af4305d35)
+
 
 ***
 
@@ -32,7 +33,7 @@
 - **CP2**: Validar que los datos se actualicen correctamente cuando se cambie la selección de la fachada.
 
 ### **2.3 Evidencia**
-<img src="https://github.com/user-attachments/assets/2ed6c94c-459b-4f59-b348-f82efe384bff" />
+![H2](https://github.com/user-attachments/assets/da450c2f-d652-479c-b88b-73178f371222)
 
 
 ***
@@ -51,7 +52,7 @@
 - **CP3**: Comprobar que los datos se actualicen en tiempo real.
 
 ### **3.3 Evidencia**
-<img src="https://github.com/user-attachments/assets/026068d4-f9ac-486c-b65b-7c2a15e718ca" />
+![H3](https://github.com/user-attachments/assets/b3a187ef-18b6-43c6-b4ac-21185be8d9bd)
 
 
 ***
@@ -73,7 +74,7 @@
 - **CP4**: Asegurar que el promedio esté expresado en grados Celsius con dos decimales.
 
 ### **4.3 Evidencia**
-<img src="https://github.com/user-attachments/assets/fb5d87da-2c85-48a0-b6f7-d17bcb1befb8" />
+![H4](https://github.com/user-attachments/assets/cf9f7342-8be7-4853-bd11-61f03c06f83d)
 
 ***
 
@@ -90,7 +91,8 @@
 - **CP2**: Validar que los datos se actualicen correctamente sin retrasos.
 
 ### **Evidencia**
-![Fachada Selected](https://github.com/user-attachments/assets/d29e8e35-f5bd-401b-a4d9-fdf58b8b194e)
+![Fachada Selected 2](https://github.com/user-attachments/assets/3f5d5069-6d04-46c2-83bd-cc23134f3361)
+
 
 ***
 
