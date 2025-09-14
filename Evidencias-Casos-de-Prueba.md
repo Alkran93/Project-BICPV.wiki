@@ -123,3 +123,4 @@
 - **CP2**: Validar que se muestren alertas en caso de fallos o desconexiones de los sensores. 
 
 ### **7.3 Evidencia**
+![H20](https://github.com/user-attachments/assets/eec62b36-e812-448c-ba75-42589bc6cdd0)
