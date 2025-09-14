@@ -27,12 +27,13 @@
 # Sprint 1: 
 ##  Reuniones con el Cliente:
 ### Reunión 1: Aclaraciones de dudas via whastapp
-![WhatsApp Image 2025-09-13 at 9 12 54 PM](https://github.com/user-attachments/assets/35a34c93-1d90-4b43-819e-702367d1b3cb)
-![WhatsApp Image 2025-09-13 at 9 12 54 PM (1)](https://github.com/user-attachments/assets/5c7b0e36-e1ce-4ca8-909b-f3070f6bef2a)
+
+<img src="https://github.com/user-attachments/assets/0a434052-38ee-4308-901c-271339fed728" width="400" height="900">
+<img src="https://github.com/user-attachments/assets/5c7b0e36-e1ce-4ca8-909b-f3070f6bef2a" width="400" height="900">
 
 
 ### Reunión 2: Explicación de objetivos y justificación del proyecto desde el punto de vista del cliente
-![image 2](https://github.com/user-attachments/assets/a4951948-01ee-49ab-b5b8-57f879272237)
+<img src="https://github.com/user-attachments/assets/a4951948-01ee-49ab-b5b8-57f879272237" width="400" height="900">
 
 ***
 
