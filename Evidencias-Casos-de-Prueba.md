@@ -1,4 +1,4 @@
-## HU1 - Vista General de Ambas Fachadas
+## 1. HU1 - Vista General de Ambas Fachadas
 
 **Criterios de Aceptación**  
 * Dada la existencia de dos fachadas solares (con y sin refrigeración activa),  
@@ -6,6 +6,7 @@
 * Entonces debo poder ver la vista general de ambas fachadas con sus respectivos datos clave (temperatura, potencia generada, irradiancia) para compararlas visualmente.  
 
 **Casos de prueba**  
+
 - **CP1**: Verificar que al acceder al dashboard se visualicen correctamente los datos de ambas fachadas.
 
 - **CP2**: Validar que las tres variables clave (temperatura promedio, potencia, irradiancia) se muestran por cada fachada.  
@@ -13,10 +14,11 @@
 - **CP3**: Comprobar que la información se actualiza en tiempo real sin necesidad de recargar la página.
 
 **Evidencia**  
-<img width="1366" height="368" alt="Main Page" src="https://github.com/user-attachments/assets/29071c5b-c449-4bd5-aa78-4fcebe0631c4" />
+
+<img src="https://github.com/user-attachments/assets/29071c5b-c449-4bd5-aa78-4fcebe0631c4" />
 ---
 
-## HU2 - Datos Específicos de Cada Fachada
+## 2. HU2 - Datos Específicos de Cada Fachada
 
 **Criterios de Aceptación**  
 * Dada la visualización de ambas fachadas en el dashboard,  
@@ -32,7 +34,7 @@
 
 ---
 
-## HU3 - Temperatura de los 15 Sensores en la Fachada Sin Refrigeración
+## 3. HU3 - Temperatura de los 15 Sensores en la Fachada Sin Refrigeración
 
 **Criterios de Aceptación**  
 * Dada la fachada sin refrigeración activa,  
@@ -49,7 +51,7 @@
 
 ---
 
-## HU4 - Promedio de Temperatura por Panel en la Fachada Sin Refrigeración
+## 4. HU4 - Promedio de Temperatura por Panel en la Fachada Sin Refrigeración
 
 **Criterios de Aceptación**  
 * Dada la fachada sin refrigeración activa,  
@@ -70,7 +72,7 @@
 
 ---
 
-## HU5 - Visualización de Variables Ambientales
+## 5. HU5 - Visualización de Variables Ambientales
 
 **Criterios de Aceptación**  
 * Dada la configuración de la fachada solar con sensores ambientales instalados,  
@@ -84,10 +86,9 @@
 **Evidencia**
 ![Fachada Selected](https://github.com/user-attachments/assets/d29e8e35-f5bd-401b-a4d9-fdf58b8b194e)
 
-
 ---
 
-## HU8 - Gráfica de Promedios de Temperaturas
+## 6. HU8 - Gráfica de Promedios de Temperaturas
 
 **Criterios de Aceptación**  
 * Dada la visualización de las dos fachadas (con y sin refrigeración activa),  
