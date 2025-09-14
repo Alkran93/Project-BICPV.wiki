@@ -7,7 +7,7 @@
 
 **Casos de prueba**  
 - **CP1**: Verificar que al acceder al dashboard se visualicen correctamente los datos de ambas fachadas.
-<img width="1366" height="468" alt="Main Page" src="https://github.com/user-attachments/assets/29071c5b-c449-4bd5-aa78-4fcebe0631c4" />
+<img width="1366" height="368" alt="Main Page" src="https://github.com/user-attachments/assets/29071c5b-c449-4bd5-aa78-4fcebe0631c4" />
 
 - **CP2**: Validar que las tres variables clave (temperatura promedio, potencia, irradiancia) se muestran por cada fachada.  
 
