@@ -1,4 +1,4 @@
-# Resumen Ejecutivo
+# 1.Resumen Ejecutivo
 ## 1.1 Descripción del Negocio
 
 El negocio se centra en el desarrollo de un sistema de monitoreo en tiempo real para fachadas solares fotovoltaicas con concentración integrada (BICPV). Este sistema está diseñado para recopilar y analizar datos de sensores instalados en las fachadas solares, tales como temperatura superficial, irradiancia solar, velocidad del viento, humedad relativa, caudal del refrigerante y potencia generada. El sistema permite comparar el rendimiento de fachadas solares con refrigeración activa y sin refrigeración activa, proporcionando a los investigadores una herramienta poderosa para evaluar la eficiencia energética de estos sistemas en entornos urbanos.
