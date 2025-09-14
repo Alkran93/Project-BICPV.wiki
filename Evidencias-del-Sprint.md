@@ -23,4 +23,34 @@
 <img src="https://github.com/user-attachments/assets/62d5eb6d-4a9c-4fa0-8286-164d350e3794" />
 <img src="https://github.com/user-attachments/assets/86ce41cb-2b8b-486d-9acb-2a2a40a229d3" />
 
+***
+# Sprint 1: 
+##  Reuniones con el Cliente:
+### Reunión 1: Aclaraciones de dudas via whastapp
+![WhatsApp Image 2025-09-13 at 9 12 54 PM](https://github.com/user-attachments/assets/35a34c93-1d90-4b43-819e-702367d1b3cb)
+![WhatsApp Image 2025-09-13 at 9 12 54 PM (1)](https://github.com/user-attachments/assets/5c7b0e36-e1ce-4ca8-909b-f3070f6bef2a)
+
+
+### Reunión 2: Explicación de objetivos y justificación del proyecto desde el punto de vista del cliente
+![image 2](https://github.com/user-attachments/assets/a4951948-01ee-49ab-b5b8-57f879272237)
+
+***
+
+## 🔹Reuniones en equipo:
+### 1. Planeación: Se organizaron las actividades y se repartieron las tareas
+<img src="https://github.com/user-attachments/assets/e56f0f02-7530-4446-ad62-17d7ef4ccad8" />
+
+### 2. Planeación: Se evaluó el progreso de cada uno de los integrantes y se discutieron algunos temas importantes
+<img src="https://github.com/user-attachments/assets/f915cefe-be61-4bd7-9152-599582add3e8" />
+
+### 3. Planeación: Tuvimos una reunion de emregencia para planiaficar mejoras
+<img src="https://github.com/user-attachments/assets/579cbc5a-3e01-4a67-8a0f-af5d81695c08" />
+<img src="https://github.com/user-attachments/assets/58150bb3-1644-49b4-96aa-1123e2b5c81a" />
+
+### 4. Revision: Se evaluó el progreso de cada uno de los integrantes despues de la reunioón de mejoras
+<img src="https://github.com/user-attachments/assets/9300707a-7e34-43c2-8eaa-b2676b84875b" />
+
+### 5. Final: se reviso la union de backend y frontend y se hizo un recorrido completo por la applicación
+<img src="https://github.com/user-attachments/assets/e83b52af-e461-416d-8ce4-633c61c34e51" />
+
 
