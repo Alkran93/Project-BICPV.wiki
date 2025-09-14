@@ -9,6 +9,7 @@
 - Diseño de Interfaces
 - Evidencias del Sprint
 - Esquema del Plan de Negocio
+- Evidencias Casos de Prueba
 
 ---
 
