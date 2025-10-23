@@ -310,19 +310,18 @@ El presupuesto estimado puede variar, ya que algunos de los recursos necesarios 
 El presupuesto pre-operacional del Sistema de Monitoreo en Tiempo Real para Fachadas Solares BICPV comprende los recursos necesarios para desarrollar, validar y preparar el sistema antes de su lanzamiento formal al mercado. Este presupuesto contempla tanto los aportes propios del equipo emprendedor como las fuentes externas de financiamiento disponibles en el ecosistema de innovación de la Universidad EAFIT.
 
 ### 7.1.2 Tabla de presupuestos Pre-Operación
-
-| **RUBROS**                                     | **FUENTES PROPIAS (Equipo)** | **OTRAS FUENTES (Institucional/Externa)** | **TOTAL**   |
-|------------------------------------------------|-----------------------------|------------------------------------------|-------------|
-| **PERSONAL**                                    | $14.400.000                 | $0                                       | $14.400.000 |
-| **EQUIPOS**                                     | $3.500.000                  | $8.200.000                               | $11.700.000 |
-| **SOFTWARE**                                    | $0                          | $2.400.000                               | $2.400.000  |
-| **MATERIALES**                                  | $800.000                    | $4.500.000                               | $5.300.000  |
-| **SALIDAS DE CAMPO**                            | $200.000                    | $1.200.000                               | $1.400.000  |
-| **MATERIAL BIBLIOGRÁFICO**                      | $200.000                    | $0                                       | $200.000    |
-| **PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE** | $0                        | $3.000.000                               | $3.000.000  |
-| **SERVICIOS TÉCNICOS**                          | $0                          | $4.800.000                               | $4.800.000  |
-| **VIAJES**                                      | $0                          | $0                                       | $0          |
-| **TOTAL GENERAL**                               | $19.100.000                 | $24.100.000                              | $43.200.000 |
+| **RUBROS**                                           | **FUENTES PROPIAS (Equipo)** | **OTRAS FUENTES (Institucional/Externa)** | **TOTAL**   |
+|-----------------------------------------------------|-----------------------------|------------------------------------------|-------------|
+| **PERSONAL**                                         | $14.400.000                 | $0                                       | $14.400.000 |
+| **EQUIPOS**                                          | $3.500.000                  | $8.200.000                               | $11.700.000 |
+| **SOFTWARE**                                         | $0                          | $2.400.000                               | $2.400.000  |
+| **MATERIALES**                                       | $800.000                    | $4.500.000                               | $5.300.000  |
+| **SALIDAS DE CAMPO**                                 | $200.000                    | $1.200.000                               | $1.400.000  |
+| **MATERIAL BIBLIOGRÁFICO**                           | $200.000                    | $0                                       | $200.000    |
+| **PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE**   | $0                          | $3.000.000                               | $3.000.000  |
+| **SERVICIOS TÉCNICOS**                               | $0                          | $4.800.000                               | $4.800.000  |
+| **VIAJES**                                           | $0                          | $0                                       | $0          |
+| **TOTAL GENERAL**                                    | $19.100.000                 | $24.100.000                              | $43.200.000 |
 
 ## 7.2 Justificación Técnica y Administrativa por Rubro
 
@@ -330,69 +329,103 @@ El presupuesto pre-operacional del Sistema de Monitoreo en Tiempo Real para Fach
 
 Este rubro corresponde al valor estimado del trabajo intelectual y técnico del equipo de 4 desarrolladores durante el periodo de desarrollo del MVP y entregas de acuerdo a la metodología ágil seleccionada (aproximadamente 4 meses). Considerando que se trata de estudiantes de Ingeniería de Sistemas de la Universidad EAFIT en etapa de formación, se valora el tiempo dedicado en $900.000 mensuales por integrante (equivalente a medio tiempo de un desarrollador junior), lo que representa un aporte en especie de $3.600.000 mensuales del equipo completo. Este valor refleja el costo de oportunidad del tiempo invertido y constituye la contrapartida principal del equipo emprendedor.
 
+La distribución de roles justifica esta inversión: 
+
+- **Samuel Andrés Ariza Gómez** como arquitecto de software con experiencia en sistemas distribuidos, FastAPI y desarrollo backend.  
+- **Sofía Zapata** como Scrum Master con fortalezas en QA y gestión ágil.  
+- **Daniela Álvarez** como desarrolladora frontend especializada en interfaces de usuario con React 18+.  
+- **Santiago Cárdenas** como diseñador gráfico y tester.
+
+Cada miembro aporta competencias complementarias esenciales para el éxito del proyecto, tal como se ha evidenciado en las entregas pasadas.
+
 ### 7.2.2 Equipos ($11.700.000 - Propio: $3.500.000 / Institucional: $8.200.000)
 
 El componente de equipos incluye tanto hardware personal del equipo como infraestructura proporcionada por el Grupo GRID de la Universidad EAFIT.
 
-**Aportes propios ($3.500.000):**
-- 5 computadores portátiles del equipo (valorados en $700.000 c/u como aporte en uso durante 4 meses): Equipos personales utilizados para el desarrollo del backend en FastAPI, frontend en React 18+ con TypeScript, y configuración de la arquitectura de microservicios.
+### Aportes propios ($3.500.000):
 
-**Aportes institucionales ($8.200.000):**
-- 2 Raspberry Pi 4 Model B (4GB RAM) con Ubuntu 22.04 LTS para nodos edge computing: $600.000
-- Sensores térmicos DS18B20 (25 unidades) para medición de temperatura superficial en ambas fachadas: $1.250.000
-- Sensores INA219 para medición de voltaje, corriente y potencia generada (2 unidades): $180.000
-- Módulos ADC ADS1015 para lectura de presiones, velocidad del viento e irradiancia (2 unidades): $120.000
-- Sensores DHT22 para temperatura ambiente y humedad relativa (2 unidades): $80.000
-- Componentes auxiliares (cables GPIO, breadboards, conectores I2C/SPI, fuentes de alimentación): $450.000
-- Acceso a servidores y almacenamiento del laboratorio GRID (valorado por 4 meses): $4.500.000
-- Equipos de medición y validación (multímetros, pirómetros para calibración): $1.020.000
+- **5 computadores portátiles del equipo** (valorados en $700.000 c/u como aporte en uso durante 4 meses): Equipos personales utilizados para el desarrollo del backend en FastAPI, frontend en React 18+ con TypeScript, y configuración de la arquitectura de microservicios.
+
+### Aportes institucionales ($8.200.000):
+
+- **2 Raspberry Pi 4 Model B** (4GB RAM) con Ubuntu 22.04 LTS para nodos edge computing: $600.000
+- **Sensores térmicos DS18B20** (25 unidades) para medición de temperatura superficial en ambas fachadas: $1.250.000
+- **Sensores INA219** para medición de voltaje, corriente y potencia generada (2 unidades): $180.000
+- **Módulos ADC ADS1015** para lectura de presiones, velocidad del viento e irradiancia (2 unidades): $120.000
+- **Sensores DHT22** para temperatura ambiente y humedad relativa (2 unidades): $80.000
+- **Componentes auxiliares** (cables GPIO, breadboards, conectores I2C/SPI, fuentes de alimentación): $450.000
+- **Acceso a servidores y almacenamiento del laboratorio GRID** (valorado por 4 meses): $4.500.000
+- **Equipos de medición y validación** (multímetros, pirómetros para calibración): $1.020.000
+
+Esta configuración permite implementar la arquitectura IoT distribuida descrita en el plan de negocios, con capacidad para monitorear más de 25 variables en tiempo real desde ambas fachadas solares (con y sin refrigeración activa) mediante interfaces GPIO, I2C, SPI y Modbus RTU.
+
 
 ### 7.2.3 Software ($2.400.000 - Institucional)
 
 El desarrollo se basa fundamentalmente en tecnologías open-source (FastAPI, PostgreSQL con TimescaleDB, React 18+, Redis, TypeScript), sin costos de licenciamiento para las herramientas principales. Sin embargo, se contemplan servicios complementarios provistos por la universidad:
 
-- Licencias educacionales de GitHub Pro para control de versiones con GitHub Flow: $0 (gratuitas para estudiantes)
-- Servicios de infraestructura cloud para despliegue y pruebas (AWS Educate o equivalente institucional): $1.800.000
-- Herramientas de monitoreo, observabilidad y análisis estático de código (Grafana Cloud tier educacional, Ruff, pre-commit hooks): $600.000
+- **Licencias educacionales de GitHub Pro** para control de versiones con GitHub Flow: $0 (gratuitas para estudiantes)
+- **Servicios de infraestructura cloud para despliegue y pruebas** (AWS Educate o equivalente institucional): $1.800.000
+- **Herramientas de monitoreo, observabilidad y análisis estático de código** (Grafana Cloud tier educacional, Ruff, pre-commit hooks): $600.000
+
+Estos recursos permiten implementar el stack tecnológico completo descrito: microservicios FastAPI con validación de datos, base de datos PostgreSQL con extensión TimescaleDB para series temporales (optimizada para consultas en menos de 100 milisegundos sobre millones de registros), Redis para caching y mensajería pub/sub en tiempo real, y frontend en React 18+ con TypeScript siguiendo el Airbnb Style Guide.
 
 ### 7.2.4 Materiales ($5.300.000 - Propio: $800.000 / Institucional: $4.500.000)
 
-**Aportes propios ($800.000):**
-- Material de oficina y papelería para documentación del proyecto: $150.000
-- Almacenamiento externo y respaldos (discos duros, memorias USB): $250.000
-- Conectividad y servicios de internet para trabajo remoto durante 4 meses: $400.000
+### Aportes propios ($800.000):
 
-**Aportes institucionales ($4.500.000):**
-- Componentes electrónicos especializados (resistencias, capacitores, PCBs personalizados): $600.000
-- Materiales para instalación física en fachadas del laboratorio GRID (soportes, gabinetes protectores IP65): $1.800.000
-- Materiales para prototipado y pruebas de integración hardware-software: $900.000
-- Sistema de refrigeración experimental (bombas, radiadores, tubería, refrigerante para fachada con refrigeración activa): $1.200.000
+- **Material de oficina y papelería para documentación del proyecto**: $150.000
+- **Almacenamiento externo y respaldos** (discos duros, memorias USB): $250.000
+- **Conectividad y servicios de internet para trabajo remoto durante 4 meses**: $400.000
+
+### Aportes institucionales ($4.500.000):
+
+- **Componentes electrónicos especializados** (resistencias, capacitores, PCBs personalizados): $600.000
+- **Materiales para instalación física en fachadas del laboratorio GRID** (soportes, gabinetes protectores IP65): $1.800.000
+- **Materiales para prototipado y pruebas de integración hardware-software**: $900.000
+- **Sistema de refrigeración experimental** (bombas, radiadores, tubería, refrigerante para fachada con refrigeración activa): $1.200.000
+
+Estos materiales son fundamentales para la implementación física del sistema BICPV y las pruebas de validación experimental en las fachadas del laboratorio GRID, permitiendo la comparación rigurosa entre configuraciones con y sin refrigeración activa.
 
 ### 7.2.5 Salidas de Campo ($1.800.000 - Propio: $600.000 / Institucional: $1.200.000)
 
-**Aportes propios ($200.000):**
-- Alimentación durante jornadas extendidas de pruebas e integración: $200.000
+### Aportes propios ($200.000):
 
-**Aportes institucionales ($1.200.000):**
-- Transporte de equipos especializados y materiales pesados: $500.000
-- Logística de instalación de sensores en altura (equipos de seguridad, andamios, personal de apoyo): $700.000
+- **Alimentación durante jornadas extendidas de pruebas e integración**: $200.000
+
+### Aportes institucionales ($1.200.000):
+
+- **Transporte de equipos especializados y materiales pesados**: $500.000
+- **Logística de instalación de sensores en altura** (equipos de seguridad, andamios, personal de apoyo): $700.000
+
+Las salidas de campo son necesarias para la instalación física de los 25 sensores DS18B20 en distintos niveles de ambas fachadas, así como la configuración de los nodos Raspberry Pi 4, calibración de sensores de irradiancia y velocidad del viento, y validación de las lecturas en condiciones reales durante el segundo semestre de 2025.
 
 ### 7.2.6 Material Bilbiográfico ($200.000 - Propio)
 
-Acceso a literatura científica especializada, publicaciones técnicas y documentación avanzada en sistemas BIPV/BICPV, eficiencia energética de paneles fotovoltaicos bajo temperaturas elevadas, arquitecturas IoT edge-to-cloud y microservicios. 
+Acceso a literatura científica especializada, publicaciones técnicas y documentación avanzada en sistemas BIPV/BICPV, eficiencia energética de paneles fotovoltaicos bajo temperaturas elevadas (pérdidas del 15-25%), arquitecturas IoT edge-to-cloud y microservicios. Aunque la Universidad EAFIT proporciona acceso a bases de datos académicas (IEEE Xplore, ScienceDirect), se contempla la adquisición de material específico:
+
+- **Normas técnicas internacionales sobre integración de sistemas fotovoltaicos en edificaciones**.
+- **Reportes de mercado especializados sobre el sector BIPV** (industria valorada en 23.67 mil millones de dólares en 2023 con crecimiento anual proyectado del 21%).
+- **Documentación técnica sobre Performance Ratio (PR), correlaciones estadísticas irradiancia-potencia y algoritmos de análisis comparativo A/B**.
+- **Manuales de implementación de TimescaleDB, FastAPI y Redis Cluster no disponibles institucionalmente**.
+
 
 ### 7.2.7 Publicaciones, Patentes o Registro de Software ($3.000.000 - Institucional)
 
-- Registro de software ante la Dirección Nacional de Derechos de Autor (protección de la plataforma BICPV Monitor): $800.000
-- Publicación de artículo científico en conferencia nacional sobre eficiencia energética y sistemas BICPV: $1.200.000
-- Registro de marca y protección de propiedad intelectual del sistema de monitoreo: $1.000.000
+- **Registro de software ante la Dirección Nacional de Derechos de Autor** (protección de la plataforma BICPV Monitor): $800.000
+- **Publicación de artículo científico en conferencia nacional sobre eficiencia energética y sistemas BICPV**: $1.200.000
+- **Registro de marca y protección de propiedad intelectual del sistema de monitoreo**: $1.000.000
+
+Este rubro responde al objetivo de proteger los desarrollos tecnológicos, generar conocimiento académico transferible y fortalecer el posicionamiento del Grupo GRID en investigación aplicada en energías renovables, alineado con la misión de contribuir a la transición energética en Colombia.
 
 ### 7.2.8 Servicios Técnicos ($4.800.000 - Institucional)
 
-- Asesoría técnica especializada en sistemas fotovoltaicos con concentración integrada y análisis térmico: $1.800.000
-- Consultoría en arquitectura de microservicios cloud-native, escalabilidad distribuida y observabilidad enterprise-grade: $1.500.000
-- Calibración certificada de sensores (INA219, DS18B20, ADS1015) en laboratorio acreditado: $800.000
-- Servicios de hosting, despliegue y configuración de infraestructura cloud para fase de pruebas (instancias computacionales, balanceadores de carga): $700.000
+- **Asesoría técnica especializada en sistemas fotovoltaicos con concentración integrada y análisis térmico**: $1.800.000
+- **Consultoría en arquitectura de microservicios cloud-native, escalabilidad distribuida y observabilidad enterprise-grade**: $1.500.000
+- **Calibración certificada de sensores (INA219, DS18B20, ADS1015) en laboratorio acreditado**: $800.000
+- **Servicios de hosting, despliegue y configuración de infraestructura cloud para fase de pruebas** (instancias computacionales, balanceadores de carga): $700.000
+
+Estos servicios son esenciales para garantizar la calidad técnica del sistema, validar la precisión de las mediciones con margen de error inferior al 2%, preparar la infraestructura para operación continua con SLO del 99.5% de disponibilidad, y asegurar que el sistema cumpla con los requisitos de ultra-baja latencia y procesamiento de más de 25 flujos de datos en paralelo.
 
 ### 7.2.9 Viajes ($0)
 
@@ -435,11 +468,27 @@ Una vez completada la fase pre-operacional y validado el sistema en entorno de l
 
 ### 7.4.1 Justificación de Costos Fijos
 
-- **Infraestructura Cloud**: Instancias computacionales para microservicios FastAPI (2 instancias t3.medium en AWS o equivalente) y almacenamiento (100 GB EBS).
-- **Base de Datos PostgreSQL + TimescaleDB**: Servicio gestionado para almacenamiento de series temporales.
-- **Redis Cluster**: Instancia de alta disponibilidad para caching y mensajería en tiempo real.
-- **Soporte Técnico**: Medio tiempo de un ingeniero para mantenimiento y resolución de fallos.
-- **Mantenimiento de Hardware IoT**: Incluye reemplazo preventivo de sensores y calibración de instrumentos de medición.
+### Infraestructura Cloud ($1.200.000)
+Considera instancias computacionales para microservicios FastAPI (2 instancias t3.medium en AWS o equivalente), almacenamiento en bloques (100 GB EBS) y transferencia de datos. Este dimensionamiento soporta el procesamiento asíncrono de más de 25 flujos de datos en paralelo, validación y depuración en tiempo real, y cálculo de indicadores clave (Performance Ratio, correlaciones estadísticas irradiancia-potencia) con capacidad para hasta 1.000 solicitudes por segundo según especificaciones del sistema.
+
+### Base de Datos PostgreSQL + TimescaleDB ($800.000)
+Servicio gestionado con extensión TimescaleDB, incluyendo tablas temporales particionadas optimizadas para series de tiempo, respaldos incrementales diarios, y capacidad para ejecutar consultas históricas en menos de 100 milisegundos sobre millones de registros. El sistema conserva un año de datos crudos (lecturas cada 5 segundos de 25+ sensores) y hasta cinco años de información agregada, garantizando continuidad y trazabilidad para estudios de investigación a largo plazo.
+
+### Redis Cluster ($400.000)
+Instancia de alta disponibilidad para caching de datos en tiempo real y canal de mensajería pub/sub, soportando hasta 1.000 conexiones WebSocket concurrentes según arquitectura descrita. Redis asegura comunicación ágil entre procesos y habilita la transmisión de alertas sin demoras, fundamental para detectar picos térmicos superiores a 85°C y anomalías en el rendimiento de las fachadas.
+
+### Soporte Técnico ($1.500.000)
+Corresponde a medio tiempo de un ingeniero de sistemas para atención de incidencias, mantenimiento correctivo, actualización de dependencias, monitoreo proactivo y resolución de fallos. Este rol es crítico para garantizar el SLO de 99.5% de disponibilidad y tiempos de respuesta menores a un segundo en el percentil 95 proyectados para la fase de operación regular 2026.
+
+### Mantenimiento de Hardware IoT ($300.000)
+Incluye reemplazo preventivo de sensores DS18B20 expuestos a condiciones ambientales extremas, limpieza de componentes, actualización de firmware en Raspberry Pi 4 Model B con Ubuntu 22.04 LTS, calibración periódica de instrumentos de medición (INA219, ADS1015, DHT22) y verificación de interfaces de comunicación GPIO/I2C/SPI/Modbus RTU.
+
+### Respaldos y Disaster Recovery ($350.000)
+Sistema automatizado de respaldos incrementales con retención de 1 año de datos crudos (millones de puntos de datos diarios) y 5 años de información agregada, incluyendo plan de recuperación ante desastres para asegurar continuidad operativa del sistema BICPV.
+
+### Resumen
+Los costos fijos totalizan **$6.300.000 mensuales** (**$75.600.000 anuales**), representando la inversión base necesaria para operar el sistema con estándares enterprise-grade de disponibilidad, seguridad, observabilidad y rendimiento, acorde con las exigencias de un sistema IoT crítico para investigación académica y aplicaciones precomerciales en el sector energético.
+
 
 ### 7.4.2 Costos Variables (por unidad o cliente)
 
