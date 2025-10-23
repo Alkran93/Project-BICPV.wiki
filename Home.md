@@ -10,6 +10,8 @@
 - Evidencias del Sprint
 - Esquema del Plan de Negocio
 - Evidencias Casos de Prueba
+- Pruebas automatícas de software
+- Pruebas de Usabilidad
 
 ---
 
