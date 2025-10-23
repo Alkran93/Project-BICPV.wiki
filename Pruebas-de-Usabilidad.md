@@ -1,5 +1,3 @@
-# Protocolo de Pruebas de Usabilidad – BUY4U (Planificación)
-
 ## 1. Objetivos de la Prueba
 El objetivo principal de estas pruebas de usabilidad es evaluar la facilidad de uso, la eficiencia y la satisfacción general del usuario con las funcionalidades clave del sistema de monitoreo de fachadas solares BICPV. Buscamos identificar posibles puntos de fricción, validar nuestras hipótesis de diseño y recoger feedback directo de los usuarios finales antes del lanzamiento definitivo del sistema.
 
