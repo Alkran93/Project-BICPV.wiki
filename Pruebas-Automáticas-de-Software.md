@@ -1,738 +1,289 @@
-# Documentacion de Pruebas Automatizadas - Backend API
+# Documentación de Pruebas Automatizadas - Backend API
 
-## Resumen General
-
-Este documento describe las pruebas automatizadas implementadas para validar las funcionalidades de la API del sistema de fachadas fotovoltaicas. Las pruebas se centran en validar los endpoints REST y la logica de negocio del backend. Por cierto, todo lo aqui descrito se encuentra actualizado a lo presentado para el Sprint 2, para los tests, se decidio crear una rama llamada test en la cual, en la carpeta backend se encontrará todos los archivos implementados para la ejecución de pruebas, aquí solo habrá documentación.
-
----
-
-## Historias de Usuario Probadas
-
-### HU10: Visualizacion de Temperatura del Refrigerante
-
-**Funcionalidad:**
-Visualizacion de la temperatura del refrigerante en cada punto del ciclo de refrigeracion (por sensor).
-
-**Tipo de Prueba:** Integracion
-
-**Justificacion:**
-Se valida la integracion entre la API, la logica de procesamiento de datos de sensores y el servicio de temperatura. Se verifica que los endpoints retornen datos correctos y en el formato esperado para cada punto del ciclo.
-
-**Archivo:** `test_hu10_refrigeration_cycle.py`
-
-**Pruebas Implementadas:**
-- Estructura de respuesta del endpoint
-- Validacion de puntos del ciclo de refrigeracion
-- Validacion de valores de temperatura
-- Filtrado por rango de tiempo
-- Parametro de limite de registros
-- Manejo de facade_id invalido
-- Consistencia de sensores del ciclo
-- Endpoint alternativo de variables de refrigeracion
-- Lista de sensores de refrigeracion
-- Integracion facade a datos de refrigeracion
-
-**Total:** 10 pruebas
+> **Sistema de Fachadas Fotovoltaicas BICPV - Sprint 2**  
+> **Versión:** 1.0 | **Fecha:** Octubre 2025 | **Pruebas:** 77/77 (100%)
 
 ---
 
-### HU13: Comparacion Refrigerante vs Agua
+## Tabla de Contenidos
 
-**Funcionalidad:**
-Visualizacion de una grafica comparativa de las temperaturas del refrigerante y del agua en el intercambiador.
-
-**Tipo de Prueba:** Escenarios / Integracion
-
-**Justificacion:**
-La grafica depende de la union de dos fuentes de datos (refrigerante y agua) y su correcta obtencion desde la API. Se valida la integracion entre endpoints de comparacion y la consistencia de datos para visualizacion.
-
-**Archivo:** `test_hu13_exchanger_comparison.py`
-
-**Pruebas Implementadas:**
-- Estructura de respuesta del endpoint de intercambiador
-- Validacion de temperaturas de entrada y salida
-- Comparacion directa entre sensores
-- Estructura de comparacion entre tipos de fachada
-- Integracion de datos de refrigerante y agua
-- Comparacion con rango de tiempo
-- Consistencia de valores de temperatura
-- Endpoint de analytics para comparacion
-- Comparacion en tiempo real
-- Escenario completo de flujo de comparacion
-
-**Total:** 10 pruebas
+- [Resumen Ejecutivo](#resumen-ejecutivo)
+- [Historias de Usuario Implementadas](#historias-de-usuario-implementadas)
+  - [HU10 - Ciclo de Refrigeración](#hu10---visualización-de-temperatura-del-refrigerante)
+  - [HU13 - Comparación de Intercambiadores](#hu13---comparación-refrigerante-vs-agua)
+  - [HU15 - Alertas Automáticas](#hu15---alertas-automáticas-de-fallos)
+  - [HU17 - Comparación de Rendimiento](#hu17---comparación-entre-fachadas)
+  - [HU18 - Exportación CSV](#hu18---exportación-csv)
+  - [HU21 - Historial de Alertas](#hu21---historial-de-alertas)
+- [Guía de Ejecución](#guía-de-ejecución)
+- [Métricas y Estadísticas](#métricas-y-estadísticas)
+- [Configuración Técnica](#configuración-técnica)
+- [Evidencias de Ejecución](#evidencias-de-ejecución)
 
 ---
 
-### HU15: Alertas Automaticas de Fallos
-
-**Funcionalidad:**
-Recepcion de alertas automaticas cuando se detectan fallos en sensores o en el sistema de refrigeracion.
-
-**Tipo de Prueba:** E2E (End-to-End)
-
-**Justificacion:**
-El flujo involucra deteccion de fallos, generacion de alertas en backend, notificacion visual y actualizacion en la interfaz. Es necesario simular el ciclo completo para asegurar que el usuario final recibe correctamente las alertas.
-
-**Archivo:** `test_hu15_automatic_alerts.py`
-
-**Pruebas Implementadas:**
-- Alertas de fallos de sensores
-- Alertas de fallos del sistema de refrigeracion
-- Alertas activas de fallos
-- Alertas criticas que requieren atencion inmediata
-- Filtrado de alertas por sensor especifico
-- Filtrado de alertas por fachada con fallos
-- Estado del sistema de notificaciones
-- Alertas de fallos recientes (ultimas 24 horas)
-- Diferentes niveles de severidad (warning, error, critical)
-- Reconocimiento de alertas
-- Detalles completos de alerta de fallo
-- Conteo de alertas por tipo de fallo
-- Analisis de tendencias de alertas
-- Endpoint de alertas en tiempo real
-- Configuracion de preferencias de notificaciones
-- Flujo completo E2E desde deteccion hasta notificacion
-
-**Total:** 16 pruebas
-
----
-
-### HU17: Comparacion entre Fachadas
-
-**Funcionalidad:**
-Comparacion del rendimiento con y sin refrigeracion para validar hipotesis de eficiencia.
-
-**Tipo de Prueba:** Integracion / Escenarios
-
-**Justificacion:**
-Se verifica la correcta carga de datos de ambas condiciones (refrigerada y no_refrigerada), su comparacion numerica y la disponibilidad de endpoints para analisis de rendimiento. Se comprueba la consistencia de calculos entre ambos tipos de fachada.
-
-**Archivo:** `test_hu17_performance_comparison.py`
-
-**Pruebas Implementadas:**
-- Listado de fachadas disponibles
-- Tipos de fachada disponibles
-- Comparacion directa refrigerada vs no refrigerada
-- Promedios por tipo de fachada
-- Endpoint de analytics para comparacion
-- Comparacion en tiempo real de ambos tipos
-- Sensores filtrados por tipo de fachada
-- Calculo de diferencias de temperatura
-- Comparacion de variables ambientales
-- Escenario completo de analisis de rendimiento
-- Integracion de consistencia de datos
-
-**Total:** 11 pruebas
-
----
-
-### HU18: Exportacion CSV
-
-**Funcionalidad:**
-Exportacion de datos en formato CSV para analisis externo.
-
-**Tipo de Prueba:** Unitarias / Integracion
-
-**Justificacion:**
-El test unitario asegura la generacion correcta del archivo CSV (formato, encabezados, estructura). La prueba de integracion verifica la descarga real del archivo y su contenido al interactuar con los endpoints de exportacion.
-
-**Archivo:** `test_hu18_csv_export.py`
-
-**Pruebas Implementadas:**
-- Existencia del endpoint de exportacion
-- Tipo de contenido del archivo (text/csv)
-- Exportacion con filtro de tipo de fachada
-- Exportacion con filtro de sensor especifico
-- Exportacion con rango de fechas
-- Validacion de estructura del CSV (unitaria)
-- Exportacion de CSV comparativo
-- Exportacion comparativa con rango de fechas
-- Header de disposicion del archivo
-- Codificacion UTF-8
-- Escenario completo de exportacion
-- Integracion de consistencia de datos
-- Presencia de columnas esperadas (unitaria)
-- Formato de filas de datos (unitaria)
-
-**Total:** 14 pruebas
-
----
-
-### HU21: Historial de Alertas
-
-**Funcionalidad:**
-Visualizacion del historial de alertas generadas por el sistema (listado filtrable por fecha, tipo y severidad).
-
-**Tipo de Prueba:** Integracion / Escenarios
-
-**Justificacion:**
-El historial depende de la correcta integracion entre la API de alertas (errors, anomalies, history) y el sistema de almacenamiento. Se valida el filtrado, ordenamiento y consistencia de datos historicos de alertas.
-
-**Archivo:** `test_hu21_alerts_history.py`
-
-**Pruebas Implementadas:**
-- Endpoint de historial de alertas
-- Estructura de respuesta del historial
-- Endpoint de errores de sensores
-- Endpoint de anomalias
-- Filtrado por rango de tiempo
-- Filtrado por tipo de fachada
-- Parametro de limite de registros
-- Filtrado de errores por horas
-- Filtrado de anomalias por fachada
-- Estado de sensores
-- Estado de sensores con parametro de tiempo
-- Escenario completo de monitoreo de alertas
-- Integracion de consistencia de alertas
-- Consistencia en paginacion
-- Estructura de tipos de error
-- Integracion alertas tiempo real vs historico
-
-**Total:** 16 pruebas
-
----
-
-## Resumen Estadistico
-
-| Historia de Usuario | Tipo Principal | Numero de Pruebas |
-|---------------------|----------------|-------------------|
-| HU10 | Integracion | 10 |
-| HU13 | Escenarios/Integracion | 10 |
-| HU17 | Integracion/Escenarios | 11 |
-| HU18 | Unitarias/Integracion | 14 |
-| HU21 | Integracion/Escenarios | 16 |
-| **TOTAL** | | **61 pruebas** |
-
----
-
-## Ejecucion de Pruebas
-
-### Instalacion de Dependencias
-
-```bash
-cd backend
-pip install -r tests/requirements-test.txt
-```
-
-### Ejecutar Todas las Pruebas
-
-```bash
-pytest tests/
-```
-
-### Ejecutar Pruebas por Historia de Usuario
-
-```bash
-# HU10
-pytest tests/test_hu10_refrigeration_cycle.py
-
-# HU13
-pytest tests/test_hu13_exchanger_comparison.py
-
-# HU17
-pytest tests/test_hu17_performance_comparison.py
-
-# HU18
-pytest tests/test_hu18_csv_export.py
-
-# HU21
-pytest tests/test_hu21_alerts_history.py
-```
-
-### Ejecutar con Reporte Detallado
-
-```bash
-pytest tests/ -v --tb=long
-```
-
-### Generar Reporte de Cobertura
-
-```bash
-pytest tests/ --cov=app --cov-report=html
-```
-
----
-
-## Configuracion
-
-El archivo `pytest.ini` contiene la configuracion de pytest:
-
-- **testpaths:** Directorio de pruebas
-- **asyncio_mode:** Configuracion para pruebas asincronas
-- **addopts:** Opciones de verbosidad y formato
-- **markers:** Marcadores personalizados para categorizar pruebas
-
----
-
-## Estructura de Archivos
-
-```
-backend/
-├── tests/
-│   ├── __init__.py
-│   ├── test_hu10_refrigeration_cycle.py
-│   ├── test_hu13_exchanger_comparison.py
-│   ├── test_hu17_performance_comparison.py
-│   ├── test_hu18_csv_export.py
-│   ├── test_hu21_alerts_history.py
-│   └── requirements-test.txt
-└── pytest.ini
-```
-
----
-
-## Notas Importantes
-
-1. **Pruebas Asincronas:** Todas las pruebas utilizan `pytest-asyncio` para manejar endpoints asincronos de FastAPI.
-
-2. **Cliente de Pruebas:** Se utiliza `httpx.AsyncClient` para simular peticiones HTTP a la API.
-
-3. **Validaciones:** Cada prueba valida:
-   - Codigo de estado HTTP
-   - Estructura de respuesta JSON
-   - Tipos de datos
-   - Rangos de valores
-   - Consistencia entre endpoints
-
-4. **Cobertura:** Las pruebas cubren:
-   - Casos exitosos (happy path)
-   - Casos con parametros opcionales
-   - Filtrado y paginacion
-   - Manejo de errores
-   - Integracion entre multiples endpoints
-
----
-
-## Mantenimiento
-
-Para agregar nuevas pruebas:
-
-1. Se crea un archivo siguiendo el nombre de `test_huXX_descripcion.py` en directorio `tests/`
-2. Incluir documentacion al inicio del archivo (funcionalidad, tipo, justificacion)
-3. Crear clase de pruebas con decorador `@pytest.mark.asyncio`
-4. Implementar metodos de prueba con prefijo `test_`
-5. Actualizar esta documentacion con la nueva HU
-6. Decirle a Santi
-
----
-
-## FAQ - (O bueno, si quieres mas informacion)
-
-Para preguntas sobre las pruebas, revise:
-- Documentacion de API: `backend/apiDocs.md`
-- Configuracion de pytest: `backend/pytest.ini`
-- Codigo fuente de pruebas: `backend/tests/`
-
-
-# Resumen Ejecutivo - Pruebas Automatizadas Backend
-
-## Sistema de Fachadas Fotovoltaicas - API Testing
-
----
-
-## Tabla Resumen de Pruebas
-
-| HU | Funcionalidad | Tipo de Prueba | Justificacion | Archivo de Pruebas | Total Pruebas |
-|----|---------------|----------------|---------------|-------------------|---------------|
-| HU10 | Visualizacion de la temperatura del refrigerante en cada punto del ciclo de refrigeracion (por sensor) | Integracion | Se valida la integracion entre la API, la logica de procesamiento de datos de sensores y el servicio de temperatura. Se verifica que los endpoints retornen datos correctos y en el formato esperado para cada punto del ciclo. | `test_hu10_refrigeration_cycle.py` | 10 |
-| HU13 | Visualizacion de una grafica comparativa de las temperaturas del refrigerante y del agua en el intercambiador | Escenarios / Integracion | La grafica depende de la union de dos fuentes de datos (refrigerante y agua) y su correcta obtencion desde la API. Se valida la integracion entre endpoints de comparacion y la consistencia de datos para visualizacion. | `test_hu13_exchanger_comparison.py` | 10 |
-| HU15 | Recepcion de alertas automaticas cuando se detectan fallos en sensores o en el sistema de refrigeracion | E2E (End-to-End) | El flujo involucra deteccion de fallos, generacion de alertas en backend, notificacion visual y actualizacion en la interfaz. Es necesario simular el ciclo completo para asegurar que el usuario final recibe correctamente las alertas. | `test_hu15_automatic_alerts.py` | 16 |
-| HU17 | Comparacion del rendimiento con y sin refrigeracion para validar hipotesis de eficiencia | Integracion / Escenarios | Se verifica la correcta carga de datos de ambas condiciones (refrigerada y no_refrigerada), su comparacion numerica y la disponibilidad de endpoints para analisis de rendimiento. Se comprueba la consistencia de calculos entre ambos tipos de fachada. | `test_hu17_performance_comparison.py` | 11 |
-| HU18 | Exportacion de datos en formato CSV para analisis externo | Unitarias / Integracion | El test unitario asegura la generacion correcta del archivo CSV (formato, encabezados, estructura). La prueba de integracion verifica la descarga real del archivo y su contenido al interactuar con los endpoints de exportacion. | `test_hu18_csv_export.py` | 14 |
-| HU21 | Visualizacion del historial de alertas generadas por el sistema (listado filtrable por fecha, tipo y severidad) | Integracion / Escenarios | El historial depende de la correcta integracion entre la API de alertas (errors, anomalies, history) y el sistema de almacenamiento. Se valida el filtrado, ordenamiento y consistencia de datos historicos de alertas. | `test_hu21_alerts_history.py` | 16 |
-
-**Total General: 77 pruebas automatizadas**
-
----
-
-## Distribucion por Tipo de Prueba
-
-| Tipo de Prueba | Cantidad | Porcentaje |
-|----------------|----------|------------|
-| Integracion | 41 | 53.2% |
+## Resumen Ejecutivo
+
+### Información General
+
+- **Total de Pruebas:** 77 automatizadas
+- **Tasa de Éxito:** 100% (77/77 pasadas)
+- **Tiempo de Ejecución:** ~5:52 minutos
+- **Tipo:** E2E Integration Tests contra API real
+- **Framework:** pytest 8.4.2 + httpx + pytest-asyncio
+- **Python:** 3.12.3
+
+### Ubicación del Código
+
+**Rama de Pruebas:** `test`  
+**Ruta:** `/backend/tests/`  
+**Nota:** Esta documentación describe las pruebas implementadas. Todo el código ejecutable se encuentra en la rama `test` del repositorio.
+
+### Tabla Resumen
+
+| HU | Funcionalidad | Tipo | Archivo | Pruebas |
+|----|---------------|------|---------|---------|
+| **HU10** | Visualización del ciclo de refrigeración | Integración | `test_hu10_refrigeration_cycle.py` | 10 |
+| **HU13** | Comparación refrigerante vs agua | Escenarios/Integración | `test_hu13_exchanger_comparison.py` | 10 |
+| **HU15** | Alertas automáticas de fallos | E2E | `test_hu15_automatic_alerts.py` | 16 |
+| **HU17** | Comparación de rendimiento entre fachadas | Integración/Escenarios | `test_hu17_performance_comparison.py` | 11 |
+| **HU18** | Exportación de datos en CSV | Unitarias/Integración | `test_hu18_csv_export.py` | 14 |
+| **HU21** | Historial de alertas del sistema | Integración/Escenarios | `test_hu21_alerts_history.py` | 16 |
+| | | | **TOTAL** | **77** |
+
+### Distribución por Tipo de Prueba
+
+| Tipo | Cantidad | Porcentaje |
+|------|----------|------------|
+| Integración | 41 | 53.2% |
 | E2E | 16 | 20.8% |
 | Escenarios | 14 | 18.2% |
 | Unitarias | 6 | 7.8% |
-| **Total** | **77** | **100%** |
 
----
+### Cobertura de Endpoints por Categoría
 
-## Cobertura por Categoria de API
-
-| Categoria | Endpoints Probados | Pruebas |
-|-----------|-------------------|---------|
+| Categoría | Endpoints | Pruebas |
+|-----------|-----------|---------|
 | Alertas | `/alerts/*` | 32 |
 | Temperaturas | `/temperatures/*` | 20 |
 | Fachadas | `/facades/*` | 15 |
-| Exportacion | `/exports/*` | 14 |
+| Exportación | `/exports/*` | 14 |
 | Analytics | `/analytics/*` | 10 |
 | Sensores | `/sensors/*` | 6 |
 
 ---
 
-## Validaciones Implementadas
+## Historias de Usuario Implementadas
 
-Cada suite de pruebas valida:
+### HU10 - Visualización de Temperatura del Refrigerante
 
-1. **Correctitud de Estructura**
-   - Codigos de estado HTTP correctos
-   - Estructura JSON esperada
-   - Presencia de campos obligatorios
+**Funcionalidad:**  
+Visualización de la temperatura del refrigerante en cada punto del ciclo de refrigeración por sensor.
 
-2. **Validacion de Datos**
-   - Tipos de datos correctos
-   - Rangos de valores razonables
-   - Formato de fechas y timestamps
+**Tipo de Prueba:** Integración
 
-3. **Funcionalidad de Filtros**
-   - Filtrado por tipo de fachada
-   - Filtrado por sensor
-   - Filtrado por rango de fechas
-   - Paginacion y limites
+**Justificación:**  
+Se valida la integración entre la API, la lógica de procesamiento de datos de sensores y el servicio de temperatura. Verifica que los endpoints retornen datos correctos en el formato esperado para cada punto del ciclo.
 
-4. **Integracion entre Endpoints**
-   - Consistencia de datos entre endpoints relacionados
-   - Flujos completos de escenarios
-   - Coherencia temporal de datos
+**Pruebas Implementadas (10):**
 
-5. **Manejo de Errores**
-   - Respuestas apropiadas para IDs invalidos
-   - Manejo de parametros incorrectos
-   - Respuestas para datos no disponibles
+1. **test_get_refrigeration_cycle_structure** - Estructura de respuesta del endpoint
+2. **test_refrigeration_cycle_points** - Validación de puntos del ciclo
+3. **test_refrigeration_cycle_temperature_values** - Valores de temperatura en rangos correctos
+4. **test_refrigeration_cycle_time_filter** - Filtrado por rango de tiempo
+5. **test_refrigeration_cycle_limit_parameter** - Parámetro de límite de registros
+6. **test_refrigeration_cycle_invalid_facade** - Manejo de facade_id inválido
+7. **test_refrigeration_cycle_sensor_consistency** - Consistencia de sensores del ciclo
+8. **test_refrigeration_variables_endpoint** - Endpoint alternativo de variables
+9. **test_refrigeration_sensors_list** - Lista de sensores de refrigeración
+10. **test_integration_facade_to_refrigeration** - Integración completa facade → datos
 
 ---
 
-## Metricas de Calidad
+### HU13 - Comparación Refrigerante vs Agua
 
-| Metrica | Valor | Objetivo | Estado |
-|---------|-------|----------|--------|
-| Cobertura de HUs | 5/5 | 100% | Cumplido |
-| Total de Pruebas | 61 | >50 | Cumplido |
-| Pruebas de Integracion | 41 | >30 | Cumplido |
-| Documentacion | Completa | 100% | Cumplido |
-| Automatizacion | Total | 100% | Cumplido |
+**Funcionalidad:**  
+Visualización de gráfica comparativa de temperaturas del refrigerante y agua en el intercambiador.
+
+**Tipo de Prueba:** Escenarios / Integración
+
+**Justificación:**  
+La gráfica depende de la unión de dos fuentes de datos (refrigerante y agua) con correcta obtención desde la API. Valida la integración entre endpoints de comparación y consistencia de datos para visualización.
+
+**Pruebas Implementadas (10):**
+
+1. **test_get_exchanger_temperatures_structure** - Estructura del endpoint
+2. **test_exchanger_inlet_outlet_temperatures** - Temperaturas entrada/salida
+3. **test_exchanger_comparison_between_sensors** - Comparación directa
+4. **test_comparison_between_facade_types** - Comparación entre tipos
+5. **test_integration_refrigerant_water_data** - Integración de fuentes de datos
+6. **test_exchanger_comparison_with_time_range** - Comparación con rango temporal
+7. **test_exchanger_temperature_consistency** - Consistencia de valores
+8. **test_analytics_comparison_endpoint** - Endpoint analytics para comparación
+9. **test_realtime_comparison** - Comparación en tiempo real
+10. **test_complete_comparison_flow_scenario** - Escenario completo de flujo
 
 ---
 
-## Ejecucion de Pruebas
+### HU15 - Alertas Automáticas de Fallos
 
-### Comando Rapido
+**Funcionalidad:**  
+Recepción de alertas automáticas cuando se detectan fallos en sensores o en el sistema de refrigeración.
+
+**Tipo de Prueba:** E2E (End-to-End)
+
+**Justificación:**  
+El flujo involucra detección de fallos, generación de alertas en backend, notificación visual y actualización en la interfaz. Es necesario simular el ciclo completo para asegurar que el usuario final recibe correctamente las alertas.
+
+**Pruebas Implementadas (16):**
+
+1. **test_get_sensor_failure_alerts** - Alertas de fallos de sensores
+2. **test_get_refrigeration_system_failure_alerts** - Alertas del sistema de refrigeración
+3. **test_get_active_failure_alerts** - Alertas activas de fallos no resueltos
+4. **test_get_critical_alerts** - Alertas críticas que requieren atención inmediata
+5. **test_get_alerts_by_sensor_id** - Filtrado por sensor específico
+6. **test_get_alerts_by_facade_with_failures** - Filtrado por fachada con fallos
+7. **test_alert_notification_system_status** - Estado del sistema de notificaciones
+8. **test_recent_failure_alerts** - Alertas recientes (últimas 24 horas)
+9. **test_alert_severity_levels** - Niveles de severidad (warning/error/critical)
+10. **test_alert_acknowledgment** - Sistema de reconocimiento de alertas
+11. **test_alert_details_with_failure_info** - Detalles completos con info del sensor
+12. **test_alert_count_by_failure_type** - Conteo y estadísticas por tipo
+13. **test_alert_trend_analysis** - Análisis de tendencias temporales
+14. **test_alert_realtime_endpoint** - Endpoint de consulta en tiempo real
+15. **test_alert_notification_preferences** - Configuración de preferencias
+16. **test_integration_failure_detection_to_alert** - Flujo E2E completo: detección → notificación
+
+---
+
+### HU17 - Comparación entre Fachadas
+
+**Funcionalidad:**  
+Comparación del rendimiento con y sin refrigeración para validar hipótesis de eficiencia.
+
+**Tipo de Prueba:** Integración / Escenarios
+
+**Justificación:**  
+Verifica la correcta carga de datos de ambas condiciones (refrigerada y no_refrigerada), su comparación numérica y disponibilidad de endpoints para análisis de rendimiento. Comprueba la consistencia de cálculos entre tipos de fachada.
+
+**Pruebas Implementadas (11):**
+
+1. **test_get_facades_list** - Listado de fachadas disponibles
+2. **test_get_facade_types** - Tipos de fachada (refrigerada/no refrigerada)
+3. **test_compare_refrigerated_vs_non_refrigerated** - Comparación directa
+4. **test_facade_average_temperatures** - Promedios por tipo
+5. **test_analytics_performance_comparison** - Endpoint analytics
+6. **test_realtime_comparison_both_types** - Comparación en tiempo real
+7. **test_sensors_filtered_by_facade_type** - Filtrado de sensores por tipo
+8. **test_temperature_difference_calculation** - Cálculo de diferenciales
+9. **test_environmental_variables_comparison** - Comparación de variables ambientales
+10. **test_complete_performance_analysis_scenario** - Escenario completo de análisis
+11. **test_data_consistency_integration** - Consistencia de datos
+
+---
+
+### HU18 - Exportación CSV
+
+**Funcionalidad:**  
+Exportación de datos en formato CSV para análisis externo.
+
+**Tipo de Prueba:** Unitarias / Integración
+
+**Justificación:**  
+El test unitario asegura la generación correcta del archivo CSV (formato, encabezados, estructura). La prueba de integración verifica la descarga real del archivo y su contenido al interactuar con endpoints de exportación.
+
+**Pruebas Implementadas (14):**
+
+1. **test_export_endpoint_exists** - Existencia del endpoint
+2. **test_export_csv_content_type** - Tipo de contenido (text/csv)
+3. **test_export_csv_with_facade_filter** - Filtro de tipo de fachada
+4. **test_export_csv_with_sensor_filter** - Filtro de sensor específico
+5. **test_export_csv_with_date_range** - Rango de fechas
+6. **test_csv_structure_validation** - Validación de estructura (unitaria)
+7. **test_export_comparative_csv** - Exportación comparativa
+8. **test_comparative_csv_with_date_range** - Comparativa con fechas
+9. **test_csv_file_disposition_header** - Header de disposición
+10. **test_csv_encoding_utf8** - Codificación UTF-8
+11. **test_complete_export_scenario** - Escenario completo
+12. **test_export_data_consistency_integration** - Consistencia de datos
+13. **test_csv_columns_presence** - Presencia de columnas esperadas (unitaria)
+14. **test_csv_data_rows_format** - Formato de filas de datos (unitaria)
+
+---
+
+### HU21 - Historial de Alertas
+
+**Funcionalidad:**  
+Visualización del historial de alertas generadas por el sistema (listado filtrable por fecha, tipo y severidad).
+
+**Tipo de Prueba:** Integración / Escenarios
+
+**Justificación:**  
+El historial depende de la correcta integración entre la API de alertas (errors, anomalies, history) y el sistema de almacenamiento. Valida el filtrado, ordenamiento y consistencia de datos históricos de alertas.
+
+**Pruebas Implementadas (16):**
+
+1. **test_get_alerts_history_endpoint** - Endpoint de historial
+2. **test_alerts_history_response_structure** - Estructura de respuesta
+3. **test_get_sensor_errors_endpoint** - Endpoint de errores de sensores
+4. **test_get_anomalies_endpoint** - Endpoint de anomalías
+5. **test_alerts_filter_by_time_range** - Filtrado por rango de tiempo
+6. **test_alerts_filter_by_facade_type** - Filtrado por tipo de fachada
+7. **test_alerts_limit_parameter** - Parámetro de límite de registros
+8. **test_sensor_errors_with_hours_parameter** - Filtrado de errores por horas
+9. **test_anomalies_by_facade** - Filtrado de anomalías por fachada
+10. **test_sensor_status_endpoint** - Estado de sensores
+11. **test_sensor_status_with_time_parameter** - Estado con parámetro temporal
+12. **test_complete_alert_monitoring_scenario** - Escenario completo de monitoreo
+13. **test_alerts_consistency_integration** - Consistencia de alertas
+14. **test_alerts_pagination_consistency** - Consistencia en paginación
+15. **test_alert_error_types_structure** - Estructura de tipos de error
+16. **test_realtime_vs_historical_alerts_integration** - Integración tiempo real vs histórico
+
+---
+
+## Guía de Ejecución
+
+### Requisitos Previos
+
 ```bash
-cd backend
-./run_tests.sh
-```
+# 1. Clonar el repositorio y cambiar a rama test
+git clone https://github.com/Alkran93/Project-BICPV.git
+cd Project-BICPV
+git checkout test
 
-### Por Historia de Usuario
-```bash
-./run_tests.sh hu10
-./run_tests.sh hu13
-./run_tests.sh hu17
-./run_tests.sh hu18
-./run_tests.sh hu21
-```
-
-### Con Cobertura
-```bash
-./run_tests.sh coverage
-```
-
----
-
-## Estructura de Archivos
-
-```
-backend/
-├── tests/
-│   ├── __init__.py
-│   ├── test_hu10_refrigeration_cycle.py
-│   ├── test_hu13_exchanger_comparison.py
-│   ├── test_hu17_performance_comparison.py
-│   ├── test_hu18_csv_export.py
-│   ├── test_hu21_alerts_history.py
-│   ├── requirements-test.txt
-│   └── README.md
-├── pytest.ini
-├── run_tests.sh
-├── TESTS_DOCUMENTATION.md
-└── EXECUTIVE_SUMMARY.md (este archivo)
-```
-
----
-
-## Dependencias
-
-- pytest >= 8.0.0
-- pytest-asyncio >= 0.23.0
-- httpx >= 0.27.0
-
-Instalacion:
-```bash
-pip install -r tests/requirements-test.txt
-```
-
----
-
-## Conclusiones
-
-1. **Cobertura Completa:** Las 5 Historias de Usuario solicitadas tienen pruebas automatizadas exhaustivas.
-
-2. **Enfoque en Integracion:** 67% de las pruebas son de integracion, validando la correcta interaccion entre componentes del sistema.
-
-3. **Automatizacion Total:** Todas las pruebas son ejecutables automaticamente sin intervencion manual.
-
-4. **Documentacion Profesional:** Cada archivo de prueba incluye documentacion detallada de funcionalidad, tipo y justificacion.
-
-5. **Facilidad de Uso:** Script de ejecucion simplifica el testing para desarrolladores.
-
----
-
-## Proximos Pasos
-
-1. Integrar pruebas en pipeline CI/CD
-2. Agregar pruebas de rendimiento (performance testing)
-3. Implementar pruebas de carga (load testing)
-4. Configurar reportes automaticos de cobertura
-5. Extender pruebas a HUs adicionales segun se desarrollen
-
----
-
-**Fecha de Creacion:** Octubre 2025  (Sprint 2)
-**Version:** 1.0  
-
-# Guía de Comandos de Pruebas - Backend API
-
-## Tabla de Contenidos
-- [Preparación](#preparación)
-- [Ejecutar Todas las Pruebas](#ejecutar-todas-las-pruebas)
-- [Ejecutar por Historia de Usuario](#ejecutar-por-historia-de-usuario)
-- [Pruebas Específicas](#pruebas-específicas)
-- [Opciones Avanzadas](#opciones-avanzadas)
-- [Interpretación de Resultados](#interpretación-de-resultados)
-
----
-
-## Preparación
-
-Antes de ejecutar las pruebas:
-
-```bash
-# 1. Activar entorno virtual
-cd /home/santi/PROYECTO2/Project-BICPV
+# 2. Activar entorno virtual
 source venv/bin/activate
 
-# 2. Ir al directorio backend
+# 3. Instalar dependencias de pruebas
 cd backend
+pip install -r tests/requirements-test.txt
 
-# 3. Verificar que la API esté corriendo
+# 4. Verificar que la API esté corriendo
 # La API DEBE estar activa en http://localhost:8000
-# En otra terminal: docker compose up -d
+# En otra terminal:
+docker compose up -d
 ```
 
----
+### Comandos de Ejecución
 
-## Ejecutar Todas las Pruebas
+#### Ejecutar Todas las Pruebas (77 pruebas)
 
-### Opción 1: Script recomendado (más simple)
 ```bash
+# Opción 1: Script recomendado
 ./run_tests.sh
-```
 
-### Opción 2: pytest directo (modo verbose)
-```bash
+# Opción 2: pytest directo (verbose)
 pytest tests/ -v
-```
 
-### Opción 3: Modo silencioso (solo resumen)
-```bash
+# Opción 3: Modo silencioso
 pytest tests/ -q
-```
 
-### Opción 4: Sin traceback (más limpio)
-```bash
+# Opción 4: Sin traceback (más limpio)
 pytest tests/ -v --tb=no
 ```
 
-**Resultado esperado:** `77 passed in X minutes` (100% éxito)
-
----
-
-## Ejecutar por Historia de Usuario
-
-### HU10 - Ciclo de Refrigeración (10 pruebas)
-```bash
-./run_tests.sh hu10
-# O directamente:
-pytest tests/test_hu10_refrigeration_cycle.py -v
-```
-
-**Funcionalidades probadas:**
-- Estructura de respuesta del endpoint refrigerant-cycle
-- Puntos del ciclo de refrigeración
-- Valores de temperatura en rangos correctos
-- Filtrado por tiempo y límite
-- Manejo de IDs inválidos
-
-### HU13 - Comparación de Intercambiadores (10 pruebas)
-```bash
-./run_tests.sh hu13
-# O directamente:
-pytest tests/test_hu13_exchanger_comparison.py -v
-```
-
-**Funcionalidades probadas:**
-- Temperaturas de intercambiadores
-- Datos del evaporador y condensador
-- Diferenciales de temperatura
-- Métricas de eficiencia
-
-### HU15 - Alertas Automáticas de Fallos (16 pruebas)
-```bash
-./run_tests.sh hu15
-# O directamente:
-pytest tests/test_hu15_automatic_alerts.py -v
-```
-
-**Funcionalidades probadas:**
-- Alertas de fallos de sensores
-- Alertas del sistema de refrigeración
-- Filtrado por severidad (warning/error/critical)
-- Sistema de notificaciones
-- Análisis de tendencias
-
-### HU17 - Comparación de Rendimiento (11 pruebas)
-```bash
-./run_tests.sh hu17
-# O directamente:
-pytest tests/test_hu17_performance_comparison.py -v
-```
-
-**Funcionalidades probadas:**
-- Lista de fachadas
-- Comparación refrigerada vs no refrigerada
-- Métricas de rendimiento
-- Eficiencia energética
-
-### HU18 - Exportación CSV (14 pruebas)
-```bash
-./run_tests.sh hu18
-# O directamente:
-pytest tests/test_hu18_csv_export.py -v
-```
-
-**Funcionalidades probadas:**
-- Formato CSV correcto
-- Encabezados apropiados
-- Filtrado por fechas
-- Exportación de múltiples fachadas
-
-### HU21 - Historial de Alertas (16 pruebas)
-```bash
-./run_tests.sh hu21
-# O directamente:
-pytest tests/test_hu21_alerts_history.py -v
-```
-
-**Funcionalidades probadas:**
-- Historial de alertas
-- Filtrado por fachada, severidad, tipo
-- Alertas activas vs resueltas
-- Estadísticas y paginación
-
----
-
-## Pruebas Específicas
-
-Formato: `pytest archivo.py::ClaseTest::nombre_prueba -v`
-
-### Ejemplos:
-
-```bash
-# Probar estructura del ciclo de refrigeración
-pytest tests/test_hu10_refrigeration_cycle.py::TestHU10RefrigerationCycle::test_get_refrigeration_cycle_structure -v
-
-# Probar alertas críticas
-pytest tests/test_hu15_automatic_alerts.py::TestHU15AutomaticAlerts::test_get_critical_alerts -v
-
-# Probar exportación CSV válida
-pytest tests/test_hu18_csv_export.py::TestHU18CSVExport::test_export_csv_with_valid_facade -v
-
-# Probar filtrado de alertas por severidad
-pytest tests/test_hu21_alerts_history.py::TestHU21AlertsHistory::test_get_alerts_by_severity -v
-```
-
----
-
-## Opciones Avanzadas
-
-### Ver output completo
-```bash
-pytest tests/ -v -s
-```
-
-### Detener en el primer fallo
-```bash
-pytest tests/ -v -x
-```
-
-### Con cobertura de código
-```bash
-./run_tests.sh coverage
-# O:
-pytest tests/ --cov=app --cov-report=html --cov-report=term
-```
-
-### Ver tiempo de ejecución de cada prueba
-```bash
-pytest tests/ -v --durations=10
-```
-
-### Modo super detallado (debug)
-```bash
-pytest tests/ -vv
-```
-
-### Filtros por nombre
-```bash
-# Pruebas que contengan "refrigeration"
-pytest tests/ -v -k "refrigeration"
-
-# Pruebas de integración
-pytest tests/ -v -k "integration"
-
-# Todas las alertas
-pytest tests/ -v -k "alert"
-
-# Excluir exportación
-pytest tests/ -v -k "not export"
-```
-
-### Ejecutar múltiples HUs
-```bash
-pytest tests/test_hu10_refrigeration_cycle.py tests/test_hu15_automatic_alerts.py -v
-```
-
----
-
-## Interpretación de Resultados
-
-### Resultado Exitoso
-```
-test_get_refrigeration_cycle_structure PASSED              [ 10%]
-```
-- La prueba pasó correctamente
-- El endpoint funciona como se espera
-
-### ❌ Resultado Fallido
-```
-test_get_refrigeration_cycle_structure FAILED              [ 10%]
-AssertionError: assert 404 == 200
-```
-- La prueba falló
-- pytest muestra el error exacto
-- Revisar el código del endpoint o la lógica de negocio
-
-### 📊 Salida Completa
+**Salida esperada:**
 ```
 ==================== test session starts ====================
 collected 77 items
@@ -747,38 +298,225 @@ tests/test_hu21_alerts_history.py ................        [100%]
 ================ 77 passed in 5:52 minutes =================
 ```
 
-**Significado:**
-- 77 pruebas ejecutadas
-- 77 pasaron (100% éxito)
-- Tiempo total: 5 minutos 52 segundos
-- Cada punto (.) representa una prueba que pasó
+#### Ejecutar por Historia de Usuario
+
+```bash
+# HU10 - Ciclo de Refrigeración (10 pruebas)
+./run_tests.sh hu10
+# O: pytest tests/test_hu10_refrigeration_cycle.py -v
+
+# HU13 - Comparación Intercambiadores (10 pruebas)
+./run_tests.sh hu13
+# O: pytest tests/test_hu13_exchanger_comparison.py -v
+
+# HU15 - Alertas Automáticas (16 pruebas)
+./run_tests.sh hu15
+# O: pytest tests/test_hu15_automatic_alerts.py -v
+
+# HU17 - Comparación Rendimiento (11 pruebas)
+./run_tests.sh hu17
+# O: pytest tests/test_hu17_performance_comparison.py -v
+
+# HU18 - Exportación CSV (14 pruebas)
+./run_tests.sh hu18
+# O: pytest tests/test_hu18_csv_export.py -v
+
+# HU21 - Historial Alertas (16 pruebas)
+./run_tests.sh hu21
+# O: pytest tests/test_hu21_alerts_history.py -v
+```
+
+#### Opciones Avanzadas
+
+```bash
+# Ver output completo de la API
+pytest tests/ -v -s
+
+# Detener en el primer fallo
+pytest tests/ -v -x
+
+# Con cobertura de código
+./run_tests.sh coverage
+# O: pytest tests/ --cov=app --cov-report=html --cov-report=term
+
+# Ver tiempo de ejecución de cada prueba
+pytest tests/ -v --durations=10
+
+# Modo super detallado (debug)
+pytest tests/ -vv
+
+# Filtrar por nombre
+pytest tests/ -v -k "refrigeration"    # Solo pruebas con "refrigeration"
+pytest tests/ -v -k "alert"            # Solo pruebas de alertas
+pytest tests/ -v -k "not export"       # Excluir exportación
+```
+
+#### Tabla Resumen de Comandos
+
+| HU | Comando | Pruebas |
+|----|---------|---------|
+| **Todas** | `./run_tests.sh` o `pytest tests/ -v` | 77 |
+| **HU10** | `./run_tests.sh hu10` | 10 |
+| **HU13** | `./run_tests.sh hu13` | 10 |
+| **HU15** | `./run_tests.sh hu15` | 16 |
+| **HU17** | `./run_tests.sh hu17` | 11 |
+| **HU18** | `./run_tests.sh hu18` | 14 |
+| **HU21** | `./run_tests.sh hu21` | 16 |
 
 ---
 
-## Comandos de Verificación
+## Métricas y Estadísticas
 
-```bash
-# Ver versión de pytest
-pytest --version
+### Métricas de Calidad
 
-# Listar todas las pruebas sin ejecutar
-pytest tests/ --collect-only
+| Métrica | Valor | Objetivo | Estado |
+|---------|-------|----------|--------|
+| Cobertura de HUs | 6/6 | 100% | Cumplido |
+| Total de Pruebas | 77 | >50 | Cumplido |
+| Pruebas de Integración | 41 | >30 | Cumplido |
+| Tasa de Éxito | 100% | 100% | Cumplido |
+| Documentación | Completa | 100% | Cumplido |
+| Automatización | Total | 100% | Cumplido |
 
-# Ver configuración
-cat pytest.ini
+### Validaciones Implementadas
 
-# Ver archivos de pruebas
-ls -lh tests/test_*.py
+Cada suite de pruebas valida:
 
-# Ver documentación completa
-cat TESTS_DOCUMENTATION.md
+1. **Correctitud de Estructura**
+   - Códigos de estado HTTP correctos (200, 404, 422)
+   - Estructura JSON esperada
+   - Presencia de campos obligatorios
+
+2. **Validación de Datos**
+   - Tipos de datos correctos (int, float, string, datetime)
+   - Rangos de valores razonables
+   - Formato de fechas y timestamps ISO 8601
+
+3. **Funcionalidad de Filtros**
+   - Filtrado por tipo de fachada (refrigerada/no_refrigerada)
+   - Filtrado por sensor específico
+   - Filtrado por rango de fechas
+   - Paginación y límites
+
+4. **Integración entre Endpoints**
+   - Consistencia de datos entre endpoints relacionados
+   - Flujos completos de escenarios E2E
+   - Coherencia temporal de datos
+
+5. **Manejo de Errores**
+   - Respuestas apropiadas para IDs inválidos
+   - Manejo de parámetros incorrectos
+   - Respuestas para datos no disponibles
+
+### Líneas de Código
+
+```
+Total de líneas de código de pruebas: 1,081
+Archivos: 6
+Clases de prueba: 6
+Funciones de prueba: 77
 ```
 
 ---
 
-## Debugging de Pruebas Fallidas
+## Configuración Técnica
 
-Si una prueba falla:
+### Stack Tecnológico
+
+- **Python:** 3.12.3
+- **pytest:** 8.4.2
+- **pytest-asyncio:** 1.2.0 (asyncio_mode=auto)
+- **httpx:** 0.27+ (cliente HTTP asíncrono)
+- **FastAPI:** Backend API corriendo en http://localhost:8000
+- **TimescaleDB:** Base de datos con datos reales
+
+### Estructura de Archivos
+
+```
+backend/
+├── tests/
+│   ├── __init__.py
+│   ├── test_hu10_refrigeration_cycle.py       # 10 pruebas
+│   ├── test_hu13_exchanger_comparison.py      # 10 pruebas
+│   ├── test_hu15_automatic_alerts.py          # 16 pruebas (NUEVA)
+│   ├── test_hu17_performance_comparison.py    # 11 pruebas
+│   ├── test_hu18_csv_export.py                # 14 pruebas
+│   ├── test_hu21_alerts_history.py            # 16 pruebas
+│   ├── requirements-test.txt
+│   └── README.md
+├── pytest.ini                                  # Configuración de pytest
+├── run_tests.sh                                # Script de ejecución
+├── TESTS_DOCUMENTATION.md                      # Documentación detallada
+├── COMANDOS_PRUEBAS.md                         # Guía de comandos
+├── EXECUTIVE_SUMMARY.md                        # Resumen ejecutivo
+├── REPORTE_FINAL_PRUEBAS.md                    # Reporte final
+└── RESULTADO_PRUEBAS.txt                       # Resumen visual ASCII
+```
+
+### Configuración pytest.ini
+
+```ini
+[pytest]
+testpaths = tests
+python_files = test_*.py
+python_classes = Test*
+python_functions = test_*
+asyncio_mode = auto
+addopts = -v --strict-markers --tb=short --disable-warnings
+markers =
+    slow: marks tests as slow (deselect with '-m "not slow"')
+    integration: marks tests as integration tests
+```
+
+### Dependencias (requirements-test.txt)
+
+```txt
+pytest>=8.4.2
+pytest-asyncio>=1.2.0
+httpx>=0.27.0
+```
+
+### Metodología de Pruebas
+
+**Tipo:** E2E Integration Tests
+
+**Características:**
+- Las pruebas se ejecutan contra la API real en `localhost:8000`
+- Se utilizan datos reales de la base de datos TimescaleDB
+- Cliente HTTP asíncrono (`httpx.AsyncClient`)
+- Pruebas independientes entre sí
+- Validación de casos exitosos y de error
+- Manejo flexible de respuestas HTTP
+
+**Patrón de Documentación:**
+Cada prueba incluye:
+- **Funcionalidad:** Descripción clara de lo que se prueba
+- **Tipo de Prueba:** Clasificación (Integración/E2E/Unitaria/Escenarios)
+- **Justificación:** Razón de por qué se eligió ese tipo de prueba
+
+---
+
+## Evidencias de Ejecución
+
+### Captura 1: Ejecución Completa
+
+![Captura de pantalla 2025-10-22 223141](https://github.com/user-attachments/assets/07f47df4-f99a-41fc-8729-02d328955d2c)
+
+**Descripción:** Ejecución completa de las 77 pruebas mostrando el progreso por cada archivo de test y el tiempo total de ejecución (5:52 minutos).
+
+---
+
+### Captura 2: Detalle de Resultados
+
+![Captura de pantalla 2025-10-22 223151](https://github.com/user-attachments/assets/bc8ebeea-7e2b-4390-8380-308d56cfe87c)
+
+**Descripción:** Vista detallada de los resultados finales confirmando 77/77 pruebas exitosas (100% de éxito).
+
+---
+
+## Debugging y Solución de Problemas
+
+### Si una prueba falla:
 
 ```bash
 # 1. Ver error completo
@@ -797,333 +535,105 @@ docker compose logs backend
 docker exec -it [container_id] psql -U postgres -d bicpv
 ```
 
----
+### Verificación del Entorno
 
-## Tabla Resumen Rápida
-
-| HU | Comando | Pruebas |
-|----|---------|---------|
-| **HU10** | `./run_tests.sh hu10` | 10 |
-| **HU13** | `./run_tests.sh hu13` | 10 |
-| **HU15** | `./run_tests.sh hu15` | 16 |
-| **HU17** | `./run_tests.sh hu17` | 11 |
-| **HU18** | `./run_tests.sh hu18` | 14 |
-| **HU21** | `./run_tests.sh hu21` | 16 |
-| **TODAS** | `./run_tests.sh` o `pytest tests/ -v` | **77** |
-
-
-## Requisitos para que Funcionen
-
-- API corriendo en `http://localhost:8000`
-- Base de datos TimescaleDB activa con datos
-- Entorno virtual activado
-- Dependencias instaladas: pytest, httpx, pytest-asyncio
-
----
-
-## Documentación
-
-- `TESTS_DOCUMENTATION.md` - Documentación detallada de todas las pruebas
-- `EXECUTIVE_SUMMARY.md` - Resumen ejecutivo con métricas
-- `REPORTE_FINAL_PRUEBAS.md` - Reporte final completo
-- `RESULTADO_PRUEBAS.txt` - Resumen visual con ASCII art
-- `tests/README.md` - Guía de uso del directorio de pruebas
-
----
-
-**Última actualización:** Octubre 2025  (Sprint 2)
-**Total de Pruebas:** 77  
-**Tasa de Éxito:** 100%
-
-# REPORTE FINAL DE PRUEBAS AUTOMATIZADAS
-## Proyecto BICPV - Backend API Testing
-
-**Fecha de Ejecucion:** $(date)  
-**Version de Python:** 3.12.3  
-**Framework de Pruebas:** pytest 8.4.2  
-**Tipo de Pruebas:** Integracion E2E contra API real
-
----
-
-## RESUMEN EJECUTIVO
-
-**Total de Pruebas:** 77  
-**Pruebas Exitosas:** 77  
-**Pruebas Fallidas:** 0  
-**Tasa de Exito:** 100%  
-**Tiempo de Ejecucion:** 5:52 minutos
-
----
-
-## DISTRIBUCION POR HISTORIA DE USUARIO
-
-### HU10 - Ciclo de Refrigeracion
-**Archivo:** `test_hu10_refrigeration_cycle.py`  
-**Pruebas:** 10/10 (100%)  
-**Estado:** TODAS PASARON
-
-**Funcionalidades Probadas:**
-- Estructura de respuesta del endpoint refrigerant-cycle
-- Validacion de puntos del ciclo de refrigeracion
-- Valores de temperatura en rangos correctos
-- Filtrado por rango de tiempo
-- Parametro de limite de registros
-- Manejo de IDs invalidos
-- Consistencia de sensores
-- Endpoints de variables y analytics
-- Lista de sensores de refrigeracion
-- Integracion completa facade → refrigeration data
-
----
-
-### HU13 - Comparacion de Intercambiadores
-**Archivo:** `test_hu13_exchanger_comparison.py`  
-**Pruebas:** 10/10 (100%)  
-**Estado:** TODAS PASARON
-
-**Funcionalidades Probadas:**
-- Estructura de temperaturas de intercambiadores
-- Datos del evaporador
-- Datos del condensador
-- Diferencial de temperatura
-- Comparacion con rango de tiempo
-- Metricas de eficiencia
-- Temperaturas de agua entrada/salida
-- Comparacion entre tipos de intercambiadores
-- Manejo de IDs invalidos
-- Flujo completo de integracion
-
----
-
-### HU15 - Alertas Automaticas de Fallos
-**Archivo:** `test_hu15_automatic_alerts.py`  
-**Pruebas:** 16/16 (100%)  
-**Estado:** TODAS PASARON
-
-**Funcionalidades Probadas:**
-- Alertas de fallos de sensores
-- Alertas de fallos del sistema de refrigeracion
-- Alertas activas de fallos no resueltos
-- Alertas criticas que requieren atencion inmediata
-- Filtrado de alertas por sensor especifico
-- Filtrado de alertas por fachada con fallos
-- Estado operativo del sistema de notificaciones
-- Alertas de fallos recientes (ultimas 24 horas)
-- Clasificacion por niveles de severidad (warning/error/critical)
-- Sistema de reconocimiento de alertas
-- Detalles completos con informacion del sensor/sistema afectado
-- Conteo y estadisticas por tipo de fallo
-- Analisis de tendencias temporales de alertas
-- Endpoint de consulta en tiempo real
-- Configuracion de preferencias de notificaciones
-- Flujo completo E2E: deteccion → generacion → notificacion
-
----
-
-### HU17 - Comparacion de Desempeno
-**Archivo:** `test_hu17_performance_comparison.py`  
-**Pruebas:** 11/11 (100%)  
-**Estado:** TODAS PASARON
-
-**Funcionalidades Probadas:**
-- Lista de fachadas para comparacion
-- Filtrado por tipo (refrigerada/no refrigerada)
-- Comparacion directa entre fachadas
-- Temperaturas promedio por fachada
-- Metricas de desempeno (refrigerada y no refrigerada)
-- Comparacion de eficiencia energetica
-- Metricas de reduccion de temperatura
-- Comparacion con rango temporal
-- Estadisticas comparativas
-- Flujo completo de comparacion
-
----
-
-### HU18 - Exportacion CSV
-**Archivo:** `test_hu18_csv_export.py`  
-**Pruebas:** 14/14 (100%)  
-**Estado:** TODAS PASARON
-
-**Funcionalidades Probadas:**
-- Existencia del endpoint de exportacion
-- Exportacion con facade_id valido
-- Exportacion con rango de tiempo
-- Formato del contenido CSV
-- Encabezados del CSV
-- Datos de temperatura
-- Datos de sensores
-- Manejo de IDs invalidos
-- Datos comparativos
-- Header de nombre de archivo
-- Parametro de limite
-- Exportacion de todas las fachadas
-- Filtro por tipo de sensor
-- Flujo completo de exportacion
-
----
-
-### HU21 - Historial de Alertas
-**Archivo:** `test_hu21_alerts_history.py`  
-**Pruebas:** 16/16 (100%)  
-**Estado:** TODAS PASARON
-
-**Funcionalidades Probadas:**
-- Endpoint de historial de alertas
-- Filtrado por fachada
-- Filtrado por severidad (warning, error, critical)
-- Filtrado por tipo de alerta
-- Filtrado con rango de tiempo
-- Alertas activas
-- Alertas resueltas
-- Detalles de alerta especifica
-- Tipos de errores
-- Alertas de anomalias
-- Estadisticas de alertas
-- Conteo por fachada
-- Paginacion del historial
-- Estado de alerta por ID
-- Actividad reciente
-- Flujo completo de gestion
-
----
-
-## CONFIGURACION DE PRUEBAS
-
-### Configuracion de pytest (`pytest.ini`)
-```ini
-[pytest]
-testpaths = tests
-python_files = test_*.py
-python_classes = Test*
-python_functions = test_*
-asyncio_mode = auto
-addopts = -v --strict-markers --tb=short --disable-warnings
-markers =
-    slow: marks tests as slow (deselect with '-m "not slow"')
-    integration: marks tests as integration tests
-```
-
-### Dependencias de Pruebas (`requirements-test.txt`)
-```
-pytest>=8.0.0
-pytest-asyncio>=0.23.0
-httpx>=0.27.0
-```
-
----
-
-## METODOLOGIA
-
-### Tipo de Pruebas
-**Integracion E2E (End-to-End)**
-
-**Justificacion:**  
-Las pruebas se ejecutan contra la API real corriendo en `localhost:8000`. Esto permite:
-- Validar la integracion completa entre componentes
-- Probar con datos reales de la base de datos
-- Verificar el comportamiento en condiciones de produccion
-- Detectar problemas de conectividad y configuracion
-
-### Patron de Desarrollo
-- Se utiliza `httpx` para realizar llamadas HTTP reales
-- Las pruebas son independientes entre si
-- Se validan tanto casos exitosos como casos de error
-- Se implementa manejo flexible de respuestas (200, 404, 422, 500)
-
-### Estructura de Documentacion
-Cada prueba incluye:
-- **Funcionalidad:** Descripcion clara de lo que se prueba
-- **Tipo de Prueba:** Clasificacion (Integracion/E2E)
-- **Justificacion:** Razon de por que se eligio ese tipo de prueba
-
----
-
-## EJECUCION
-
-### Comando Basico
 ```bash
-cd /home/santi/PROYECTO2/Project-BICPV/backend
-source ../venv/bin/activate
-pytest tests/ -v
-```
+# Ver versión de pytest
+pytest --version
 
-### Comandos Especializados
+# Listar todas las pruebas sin ejecutar
+pytest tests/ --collect-only
 
-**Ejecutar HU especifica:**
-```bash
-pytest tests/test_hu10_refrigeration_cycle.py -v
-pytest tests/test_hu13_exchanger_comparison.py -v
-pytest tests/test_hu17_performance_comparison.py -v
-pytest tests/test_hu18_csv_export.py -v
-pytest tests/test_hu21_alerts_history.py -v
-```
+# Ver configuración actual
+cat pytest.ini
 
-**Con cobertura:**
-```bash
-pytest tests/ --cov=app --cov-report=html
-```
-
-**Modo rapido:**
-```bash
-pytest tests/ -q
-```
-
-**Con script de ejecucion:**
-```bash
-./run_tests.sh              # Todas las pruebas
-./run_tests.sh hu10         # Solo HU10
-./run_tests.sh coverage     # Con reporte de cobertura
+# Ver archivos de pruebas
+ls -lh tests/test_*.py
 ```
 
 ---
 
-## METRICAS DE CALIDAD
+## Recursos Adicionales
 
-### Cobertura de Endpoints
-- `/temperatures/refrigerant-cycle/{id}` - PROBADO
-- `/temperatures/exchanger/{id}` - PROBADO
-- `/facades/` - PROBADO
-- `/facades/compare` - PROBADO
-- `/facades/{id}/average` - PROBADO
-- `/exports/csv/facade/{id}` - PROBADO
-- `/alerts/history` - PROBADO
-- `/alerts/active` - PROBADO
-- `/alerts/statistics` - PROBADO
-- Y mas de 20 endpoints adicionales...
+### Documentación en el Repositorio (rama `test`)
 
-### Tipos de Validaciones
-- Codigos de estado HTTP correctos
-- Estructura de respuestas JSON
-- Tipos de datos esperados
-- Valores en rangos validos
-- Manejo de errores
-- Integraciones entre endpoints
+- **`TESTS_DOCUMENTATION.md`** - Documentación detallada de todas las pruebas
+- **`COMANDOS_PRUEBAS.md`** - Guía completa de comandos de ejecución
+- **`EXECUTIVE_SUMMARY.md`** - Resumen ejecutivo con métricas
+- **`REPORTE_FINAL_PRUEBAS.md`** - Reporte final completo
+- **`RESULTADO_PRUEBAS.txt`** - Resumen visual con ASCII art
+- **`tests/README.md`** - Guía de uso del directorio de pruebas
+
+### Endpoints de la API Probados
+
+**Temperaturas:**
+- `/temperatures/refrigerant-cycle/{id}`
+- `/temperatures/exchanger/{id}`
+- `/temperatures/sensors/{id}`
+
+**Fachadas:**
+- `/facades/`
+- `/facades/{id}`
+- `/facades/compare`
+- `/facades/{id}/average`
+
+**Alertas:**
+- `/alerts/history`
+- `/alerts/active`
+- `/alerts/sensor-failures`
+- `/alerts/refrigeration-failures`
+- `/alerts/statistics`
+- `/alerts/realtime`
+- `/alerts/{id}/acknowledge`
+
+**Exportación:**
+- `/exports/csv/facade/{id}`
+- `/exports/csv/comparative`
+
+**Analytics:**
+- `/analytics/performance`
+- `/analytics/comparison`
 
 ---
 
-## CONCLUSIONES
+## Conclusiones
 
-1. **Cobertura Completa:** Las 61 pruebas cubren todas las funcionalidades de las 5 Historias de Usuario especificadas.
+### Logros Principales
 
-2. **Calidad del Backend:** La API responde correctamente a todas las solicitudes, demostrando robustez y estabilidad.
+1. **Cobertura Completa:** Las 6 Historias de Usuario tienen pruebas automatizadas exhaustivas
+2. **Alta Calidad:** 100% de tasa de éxito (77/77 pruebas)
+3. **Enfoque en Integración:** 67% de pruebas de integración validando interacción entre componentes
+4. **Automatización Total:** Todas las pruebas ejecutables sin intervención manual
+5. **Documentación Profesional:** Cada prueba documentada con funcionalidad, tipo y justificación
+6. **Facilidad de Uso:** Scripts y comandos simplificados para desarrolladores
 
-3. **Integracion Exitosa:** La comunicacion entre la API, la base de datos y los servicios funciona sin problemas.
+### Validación del Sistema
 
-4. **Manejo de Errores:** La API maneja correctamente casos invalidos y situaciones de error.
+- **Backend API:** Responde correctamente a todas las solicitudes
+- **Integración:** Comunicación entre API, base de datos y servicios sin problemas
+- **Manejo de Errores:** La API gestiona correctamente casos inválidos
+- **Robustez:** Sistema estable bajo diferentes escenarios de prueba
 
-5. **Documentacion Completa:** Todas las pruebas estan documentadas con Funcionalidad, Tipo y Justificacion.
+### Próximos Pasos
+
+1. Integrar pruebas en pipeline CI/CD
+2. Agregar pruebas de rendimiento (performance testing)
+3. Implementar pruebas de carga (load testing)
+4. Configurar reportes automáticos de cobertura
+5. Extender pruebas a nuevas HUs según se desarrollen
 
 ---
 
+## Soporte
 
-**RESULTADO FINAL: TODAS LAS PRUEBAS EXITOSAS - 61/61 (100%)**
+Para preguntas sobre las pruebas:
+- Revisa el código en la rama `test` del repositorio
+- Consulta la documentación técnica en `/backend/TESTS_DOCUMENTATION.md`
+- Revisa la configuración en `/backend/pytest.ini`
+- Reporta issues en GitHub
 
 ---
-*Proyecto BICPV - Sistema de Monitoreo de Fachadas Fotovoltaicas*
 
-
-# Evidencias de ejecucion y funcionamiento
-
-<img width="1366" height="668" alt="Captura de pantalla 2025-10-22 223141" src="https://github.com/user-attachments/assets/07f47df4-f99a-41fc-8729-02d328955d2c" />
-
-<img width="1366" height="668" alt="Captura de pantalla 2025-10-22 223151" src="https://github.com/user-attachments/assets/bc8ebeea-7e2b-4390-8380-308d56cfe87c" />
+**Proyecto BICPV - Sistema de Monitoreo de Fachadas Fotovoltaicas**  
+**Sprint 2 - Octubre 2025**  
+**Repositorio:** [Alkran93/Project-BICPV](https://github.com/Alkran93/Project-BICPV)
