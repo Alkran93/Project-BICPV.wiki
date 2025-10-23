@@ -1120,3 +1120,10 @@ pytest tests/ -q
 
 ---
 *Proyecto BICPV - Sistema de Monitoreo de Fachadas Fotovoltaicas*
+
+
+# Evidencias de ejecucion y funcionamiento
+
+<img width="1366" height="768" alt="Captura de pantalla 2025-10-22 223141" src="https://github.com/user-attachments/assets/07f47df4-f99a-41fc-8729-02d328955d2c" />
+
+<img width="1366" height="768" alt="Captura de pantalla 2025-10-22 223151" src="https://github.com/user-attachments/assets/bc8ebeea-7e2b-4390-8380-308d56cfe87c" />
