@@ -843,8 +843,7 @@ El sistema ha generado:
 ## Visualización de la Proyección Financiera
 
 La representación gráfica de la evolución financiera del proyecto presentaría las siguientes características:
-<alt="image1" src="https://github.com/user-attachments/assets/5efd63bd-2cd5-4f9f-baea-3001aea89dac" />
-
+<img alt="image1" src="https://github.com/user-attachments/assets/694c89b7-69ba-4552-bb9f-4a5d2df76fa4" />
 
 Esta gráfica muestra la evolución comparativa entre los ingresos (línea azul) y los egresos (línea roja) durante los 12 meses del primer año de operación.
 
@@ -858,10 +857,8 @@ Esta gráfica muestra la evolución comparativa entre los ingresos (línea azul)
 - Ocurre un **salto significativo en los ingresos**, alcanzando un pico de aproximadamente **$23,8 millones COP**, impulsado por la entrada al mercado. Aunque los egresos también suben en este mes (por expansión y mayor producción), el margen neto se vuelve claramente positivo.
 
 ### Meses 8–12:
-- Los **ingresos** mantienen una **tendencia ascendente y estable**, mientras que los egresos se estabilizan en torno a los **$13 millones COP**. Esto refl
-<alt="image2" src="https://github.com/user-attachments/assets/cee33bb7-7e2f-4c16-80f5-f3e9c7d00714" />
-eja un modelo operativo más eficiente y controlado, consolidando la rentabilidad del proyecto.
-
+- Los **ingresos** mantienen una **tendencia ascendente y estable**, mientras que los egresos se estabilizan en torno a los **$13 millones COP**. Esto refleja un modelo operativo más eficiente y controlado, consolidando la rentabilidad del proyecto.
+<img alt="image2" src="https://github.com/user-attachments/assets/0a73ac17-7761-4dee-aff2-04c022942845" />
 
 ## Análisis del Balance Acumulado
 
