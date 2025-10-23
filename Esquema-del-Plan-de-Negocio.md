@@ -781,7 +781,6 @@ La proyección asume tasa de conversión kit-a-suscripción del 70% (13 kits ven
 
 **Balance Neto Año 1:** $15.800.000 (margen neto 8.6%)
 
----
 
 ## Determinación del Punto de Equilibrio 
 
@@ -791,7 +790,6 @@ El proyecto alcanza el equilibrio operativo (ingresos mensuales ≥ egresos mens
 ### Análisis acumulado: 
 El punto de equilibrio financiero integral (balance acumulado positivo) se alcanza en el mes 10 (Octubre 2026), con un balance acumulado de $3.500.000. Este momento marca la transición hacia sostenibilidad financiera completa del proyecto.
 
----
 
 ## Análisis Interpretativo del Punto de Equilibrio 
 
@@ -803,8 +801,6 @@ El punto de equilibrio financiero integral (balance acumulado positivo) se alcan
 - **Contribución del segmento empresarial:** La entrada al mercado de construcción sostenible en el mes 7 aporta $5.000.000 de consultoría especializada más 2 kits adicionales ($12.600.000), generando flujo de caja extraordinario que reduce el déficit acumulado en 60% (de -$15.100.000 a -$6.700.000 en solo 3 meses).
 
 - **Calendario estratégico:** El punto de equilibrio en mes 10 (Octubre) es favorable estratégicamente, posicionando al proyecto con flujo de caja positivo para el cierre del año y la planificación del año 2 con solvencia demostrada.
-
----
 
 ## Margen operativo estimado:
 - **Meses 1-6:** Margen operativo negativo promedio -31.2% (fase de inversión y posicionamiento)
@@ -819,8 +815,6 @@ El margen neto del 8.6% para el primer año es saludable para un proyecto tecnol
 
 ### Proyección de mejora marginal:
 A partir del **año 2**, con base instalada establecida (16 clientes activos) y costos de adquisición reducidos, se proyecta **margen operativo del 25-30%**, típico de modelos SaaS maduros.
-
----
 
 ## Rentabilidad esperada en contexto del proyecto:
 
@@ -846,12 +840,11 @@ El sistema ha generado:
   - Alianzas con empresas internacionales del sector BIPV (mercado global de $23.67 mil millones con crecimiento del 21% anual)
   - Spin-off empresarial con potencial de escalamiento regional (Latinoamérica)
 
----
-
 ## Visualización de la Proyección Financiera
 
 La representación gráfica de la evolución financiera del proyecto presentaría las siguientes características:
-<src="https://github.com/user-attachments/assets/c28200e3-ff83-456a-832d-346156cd949f" />
+<alt="image1" src="https://github.com/user-attachments/assets/5efd63bd-2cd5-4f9f-baea-3001aea89dac" />
+
 
 Esta gráfica muestra la evolución comparativa entre los ingresos (línea azul) y los egresos (línea roja) durante los 12 meses del primer año de operación.
 
@@ -865,8 +858,10 @@ Esta gráfica muestra la evolución comparativa entre los ingresos (línea azul)
 - Ocurre un **salto significativo en los ingresos**, alcanzando un pico de aproximadamente **$23,8 millones COP**, impulsado por la entrada al mercado. Aunque los egresos también suben en este mes (por expansión y mayor producción), el margen neto se vuelve claramente positivo.
 
 ### Meses 8–12:
-- Los **ingresos** mantienen una **tendencia ascendente y estable**, mientras que los egresos se estabilizan en torno a los **$13 millones COP**. Esto refleja un modelo operativo más eficiente y controlado, consolidando la rentabilidad del proyecto.
-<src="https://github.com/user-attachments/assets/a2750a94-bc28-45e1-bf85-f207d78d4356" />
+- Los **ingresos** mantienen una **tendencia ascendente y estable**, mientras que los egresos se estabilizan en torno a los **$13 millones COP**. Esto refl
+<alt="image2" src="https://github.com/user-attachments/assets/cee33bb7-7e2f-4c16-80f5-f3e9c7d00714" />
+eja un modelo operativo más eficiente y controlado, consolidando la rentabilidad del proyecto.
+
 
 ## Análisis del Balance Acumulado
 
@@ -883,8 +878,8 @@ El **balance acumulado** muestra la diferencia entre ingresos y egresos mes a me
 
 ### Meses 10–12:
 - El balance continúa creciendo hasta alcanzar aproximadamente **$15,8 millones COP** al cierre del año, indicando una **rentabilidad consolidada**.
+<img alt="image 3" src="https://github.com/user-attachments/assets/9a8261c7-4ae1-4cda-a34d-e71ca22250cc" />
 
-<src="https://github.com/user-attachments/assets/13968145-6480-4542-b4ff-d38764a11f20" />
 ## Análisis de la Distribución de Ingresos
 
 Este **gráfico apilado** ilustra cómo se distribuyen y evolucionan las diferentes fuentes de ingresos:
