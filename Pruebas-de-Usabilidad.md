@@ -81,9 +81,10 @@ Los usuarios realizarán una serie de tareas en escenarios realistas para evalua
 
 ### Evidencias: 
 - **Prueba 1:** Identificar la fachada solar con refigerante y sin refigerante
+<img src="https://github.com/user-attachments/assets/2d840b1c-adc0-44d8-baf1-cb0681fc55bf" />
 
 - **Prueba 2:** Visualizar el rendimiento de las celdas solares
-<img src="https://github.com/user-attachments/assets/2d840b1c-adc0-44d8-baf1-cb0681fc55bf" />
+<img src="https://github.com/user-attachments/assets/4c1cf1c6-86ee-4e2e-a5e0-963645434131" />
 
 - **Prueba 3:** Detectar una celda defectuosa
 <img src="https://github.com/user-attachments/assets/011a1a8d-46be-4655-94ed-89b1a69f9484" />
