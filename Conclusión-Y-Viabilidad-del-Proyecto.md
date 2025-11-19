@@ -1,10 +1,8 @@
-***
-
-### Análisis de Viabilidad
+###  1. Análisis de Viabilidad
 
 El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV) se considera VIABLE basado en el análisis integral presentado, justificado por los siguientes aspectos:
 
-#### Viabilidad Técnica
+#### 1.1 Viabilidad Técnica
 
 • Tecnología Comprobada: El stack tecnológico (FastAPI, React 18+, PostgreSQL+TimescaleDB, Redis) está ampliamente validado en entornos enterprise.
 
@@ -14,7 +12,7 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 
 • Capacidades del Equipo: Competencias complementarias en desarrollo full-stack, gestión ágil y diseño UX/UI.
 
-#### Viabilidad Financiera
+#### 1.2 Viabilidad Financiera
 
 • Presupuesto Realista: $43.2M pre-operación con estructura equilibrada (44% propio, 56% institucional).
 
@@ -26,7 +24,7 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 
 • Modelo Recurrente: 47% de ingresos por suscripciones SaaS asegura flujo constante.
 
-#### Viabilidad de Mercado
+#### 1.3 Viabilidad de Mercado
 
 • Demanda Identificada: Grupos investigación, universidades, construcción sostenible.
 
@@ -36,7 +34,7 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 
 • Alianzas Estratégicas: Posicionamiento mediante Grupo GRID y Universidad EAFIT.
 
-#### Viabilidad Operacional
+#### 1.4 Viabilidad Operacional
 
 • Infraestructura Disponible: Laboratorio GRID, equipos, soporte institucional.
 
@@ -46,21 +44,25 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 
 ***
 
-### Factores Críticos de Éxito
+### 2. Factores Críticos de Éxito
 
-1. Validación Científica: Demostración cuantitativa de mejora en eficiencia energética (15-25% reducción pérdidas térmicas).
+#### 2.1 Validación Científica:
+• Demostración cuantitativa de mejora en eficiencia energética (15-25% reducción pérdidas térmicas).
 
-2. Adopción Académica: Conversión de primeras 5 universidades como clientes referencia.
+#### 2.2 Adopción Académica:
+• Conversión de primeras 5 universidades como clientes referencia.
 
-3. Sostenibilidad Financiera: Alcanzar punto de equilibrio en mes 10 como planeado.
+#### 2.3 Sostenibilidad Financiera: 
+• Alcanzar punto de equilibrio en mes 10 como planeado.
 
-4. Protección Intelectual: Registro exitoso de software y posibles patentes.
+#### 2.4 Protección Intelectual: 
+• Registro exitoso de software y posibles patentes.
 
 ***
 
-### Recomendaciones para Maximizar Viabilidad
+### 3. Recomendaciones para Maximizar Viabilidad
 
-#### Corto Plazo (Sprint 3-4):
+#### 3.1 Corto Plazo (Sprint 3-4):
 
 • Ejecutar pruebas de usabilidad planificadas
 
@@ -68,7 +70,7 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 
 • Iniciar proceso registro propiedad intelectual
 
-#### Mediano Plazo (Año 1):
+#### 3.2 Mediano Plazo (Año 1):
 
 • Establecer alianzas con 3+ universidades nacionales
 
@@ -76,7 +78,7 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 
 • Optimizar costos operativos basado en métricas reales
 
-#### Largo Plazo (Año 2+):
+#### 3.3 Largo Plazo (Año 2+):
 
 • Expandir a mercado empresarial construcción sostenible
 
@@ -86,7 +88,7 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 
 ***
 
-### Conclusión final
+### 4. Conclusión final
 
 El análisis realizado permite afirmar que el proyecto es viable y cuenta con las condiciones necesarias para avanzar hacia su implementación. La base técnica está bien sustentada, el modelo financiero es coherente con la escala inicial del proyecto y el enfoque responde a una necesidad real dentro del ámbito académico y de la construcción sostenible.
 
