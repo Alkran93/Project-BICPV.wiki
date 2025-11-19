@@ -57,7 +57,9 @@ Largo Plazo (Año 2+):
 Conclusión final
 
 El análisis realizado permite afirmar que el proyecto es viable y cuenta con las condiciones necesarias para avanzar hacia su implementación. La base técnica está bien sustentada, el modelo financiero es coherente con la escala inicial del proyecto y el enfoque responde a una necesidad real dentro del ámbito académico y de la construcción sostenible.
+
 Si bien existen riesgos propios de un desarrollo de esta naturaleza, todos ellos tienen rutas de mitigación alcanzables y acordes con los recursos disponibles. Esto, sumado a la experiencia del equipo y al respaldo institucional, otorga un entorno favorable para que el sistema pueda consolidarse durante sus primeras fases.
+
 El Sistema BICPV no solo aporta una solución tecnológica novedosa, sino que también abre la puerta a nuevas líneas de investigación y a la generación de información de valor para mejorar el desempeño energético en edificaciones. Por su pertinencia, su enfoque práctico y su potencial de crecimiento, el proyecto se posiciona como una iniciativa que puede aportar resultados significativos tanto en el medio académico como en la transición hacia tecnologías más eficientes en el país.
 
 
