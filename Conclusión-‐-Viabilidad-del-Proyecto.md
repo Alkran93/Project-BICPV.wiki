@@ -8,6 +8,7 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 •	Tecnología Comprobada: El stack tecnológico (FastAPI, React 18+, PostgreSQL+TimescaleDB, Redis) está ampliamente validado en entornos enterprise.
 •	Arquitectura Escalable: Diseño de microservicios permite crecimiento progresivo y mantenimiento independiente.
 
+
 •	Hardware Especializado: Configuración IoT con Raspberry Pi 4 y sensores de precisión demostrada en Sprint 1.
 
 •	Capacidades del Equipo: Competencias complementarias en desarrollo full-stack, gestión ágil y diseño UX/UI.
