@@ -18,7 +18,8 @@ A continuación, se presentan los principales riesgos que pueden influir en el d
 | Externos      | Cambios en políticas de apoyo a energías renovables | Baja | Baja | Aunque es un riesgo el apoyo gubernamental a la transición energética parece estable, por lo que el impacto sería limitado. |
 
 
-Estrategias de Contingencia
+Estrategias de Contingencia.
+
 Para cada riesgo identificado, se definen las siguientes estrategias de mitigación y contingencia:
 
 Riesgos Técnicos:
