@@ -34,16 +34,16 @@ El proyecto Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV
 
 ### 2. Factores Críticos de Éxito
 
-#### 2.1 Validación Científica:
+#### 2.1 Validación Científica
 Demostración cuantitativa de mejora en eficiencia energética (15-25% reducción pérdidas térmicas).
 
-#### 2.2 Adopción Académica:
+#### 2.2 Adopción Académica
 Conversión de primeras 5 universidades como clientes referencia.
 
-#### 2.3 Sostenibilidad Financiera: 
+#### 2.3 Sostenibilidad Financiera
 Alcanzar punto de equilibrio en mes 10 como planeado.
 
-#### 2.4 Protección Intelectual: 
+#### 2.4 Protección Intelectual
 Registro exitoso de software y posibles patentes.
 
 ***
