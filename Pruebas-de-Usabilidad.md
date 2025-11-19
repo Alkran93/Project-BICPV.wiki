@@ -76,14 +76,14 @@ Los usuarios realizarán una serie de tareas en escenarios realistas para evalua
 
 ## 7. Resultados y Pruebas
 
-Documento: 
+### Documento: 
 [Plantilla_UX-- Planeacion_prueba_de_uso BICPV.xlsx](https://github.com/user-attachments/files/23629881/Plantilla_UX--.Planeacion_prueba_de_uso.BICPV.xlsx)
 
-Evidencias: 
-Prueba 1: Identificar la fachada solar con refigerante y sin refigerante
-Prueba 2: Visualizar el rendimiento de las celdas solares
-Prueba 3: Detectar una celda defectuosa
-Prueba 4: Generar un reporte energético en PDF
-Prueba 5: Consultar alertas o notificaciones
+### Evidencias: 
+- **Prueba 1:** Identificar la fachada solar con refigerante y sin refigerante
+- **Prueba 2:** Visualizar el rendimiento de las celdas solares
+- **Prueba 3:** Detectar una celda defectuosa
+- **Prueba 4:** Generar un reporte energético en PDF
+- **Prueba 5:** Consultar alertas o notificaciones
 
 
