@@ -83,18 +83,18 @@ Los usuarios realizarán una serie de tareas en escenarios realistas para evalua
 - **Prueba 1:** Identificar la fachada solar con refigerante y sin refigerante
 
 - **Prueba 2:** Visualizar el rendimiento de las celdas solares
-<img alt="image" src="https://github.com/user-attachments/assets/2d840b1c-adc0-44d8-baf1-cb0681fc55bf" />
+<img src="https://github.com/user-attachments/assets/2d840b1c-adc0-44d8-baf1-cb0681fc55bf" />
 
 - **Prueba 3:** Detectar una celda defectuosa
 <img src="https://github.com/user-attachments/assets/011a1a8d-46be-4655-94ed-89b1a69f9484" />
 
 - **Prueba 4:** Generar un reporte energético en PDF
 
-<img width="1848" height="825" alt="image" src="https://github.com/user-attachments/assets/54962255-6cd3-4237-aa4c-1c7c4ac91165" />
-<img width="1835" height="783" alt="image" src="https://github.com/user-attachments/assets/317cfd04-8617-4ad8-9ce6-82085b52f4a3" />
+<img src="https://github.com/user-attachments/assets/54962255-6cd3-4237-aa4c-1c7c4ac91165" />
+<img src="https://github.com/user-attachments/assets/317cfd04-8617-4ad8-9ce6-82085b52f4a3" />
 
 - **Prueba 5:** Consultar alertas o notificaciones
-<img width="1857" height="818" alt="image" src="https://github.com/user-attachments/assets/c5b31569-3291-473b-8e61-9bb0983e8e46" />
-<img width="1863" height="782" alt="image" src="https://github.com/user-attachments/assets/c86b528e-9741-4248-b048-e7d3acb8098c" />
+<img src="https://github.com/user-attachments/assets/c5b31569-3291-473b-8e61-9bb0983e8e46" />
+<img src="https://github.com/user-attachments/assets/c86b528e-9741-4248-b048-e7d3acb8098c" />
 
 
