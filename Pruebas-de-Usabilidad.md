@@ -73,3 +73,10 @@ Los usuarios realizarán una serie de tareas en escenarios realistas para evalua
 - **Tasa de Éxito de la Tarea**: Porcentaje de usuarios que completan cada tarea con éxito (Meta: > 85%).
 - **Tiempo en la Tarea**: Tiempo promedio que tardan los usuarios en completar cada tarea (Meta: < 2 minutos por tarea).
 - **Escala de Usabilidad del Sistema (SUS)**: Cuestionario estandarizado de 10 preguntas que se pasará al final de la sesión para medir la percepción general de la usabilidad (Meta: Puntuación > 75/100).
+
+## 7. Resultados y Pruebas
+
+Documento: 
+[Plantilla_UX-- Planeacion_prueba_de_uso BICPV.xlsx](https://github.com/user-attachments/files/23629881/Plantilla_UX--.Planeacion_prueba_de_uso.BICPV.xlsx)
+
+
