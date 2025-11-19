@@ -1,8 +1,0 @@
-- [Definición del Producto](#definición-del-producto)
-  - [Descripción del problema y solución](#descripción)
-  - [Personas y roles](#roles)
-  - [Público objetivo](#público-objetivo)
-  - [Contexto tecnológico](#contexto)
-    - [Hardware](#hardware)
-    - [Software](#software)
-  - [Proceso de interacción](#proceso)
