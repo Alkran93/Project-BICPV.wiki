@@ -25,23 +25,30 @@ Para cada riesgo identificado, se definen las siguientes estrategias de mitigaci
 Riesgos Técnicos:
 
 •	Para fallos de integración HW/SW: Implementar un protocolo riguroso de pruebas de integración continua (CI/CD) y mantener una estrecha colaboración entre los desarrolladores de software y los ingenieros responsables del hardware. Se designará un "responsable de Integración".
+
 •	Para baja precisión de sensores: Establecer un programa de calibración periódica con laboratorios certificados y implementar algoritmos de software que detecten y corrijan (o alerten sobre) desviaciones en las lecturas de los sensores.
+
 •	Para problemas de escalabilidad: Realizar pruebas de carga regulares y diseñar la arquitectura con principios de escalabilidad horizontal desde el inicio. Utilizar servicios cloud auto escalables (como AWS Aurora o RDS) donde sea posible.
 
 Riesgos Operacionales:
 
 •	Para retrasos en el cronograma: Mantener un buffer de tiempo en la planificación, utilizar metodologías ágiles (Scrum) para priorizar funcionalidades esenciales y realizar seguimientos semanales rigurosos del progreso.
+
 •	Para falta de adopción de usuarios: Realizar las pruebas de usabilidad planificadas durante el Sprint 3 e iterar el diseño de la interfaz (UI/UX) basándose en el feedback. Ofrecer capacitaciones y documentación clara y accesible.
+
 •	Para dependencia del Grupo GRID: Formalizar los acuerdos de colaboración por escrito. Diversificar progresivamente las fuentes de apoyo, buscando alianzas con otros grupos de investigación o entidades externas para reducir la dependencia de un solo aliado.
 
 Riesgos Financieros:
 
 •	Para costos operativos superiores: Negociar precios con proveedores de cloud con compromisos de uso a largo plazo. Monitorear mensualmente las métricas de costo por cliente y ajustar la estrategia de precios si es necesario. Mantener un fondo de contingencia.
+
 •	Para dificultad para captar clientes: Iniciar las actividades comerciales y de marketing antes del lanzamiento formal (ej. mediante "landing pages" y lista de espera). Ofrecer precios introductorios o planes piloto a los primeros clientes para reducir la barrera de entrada.
+
 •	Para insuficiencia de financiamiento: Priorizar el desarrollo en función del financiamiento asegurado. Buscar activamente fuentes alternativas como convocatorias del Fondo Emprender (SENA), Ruta N, o capital ángel, presentando el avance del MVP como ventaja.
 
 Riesgos Externos:
 
 •	Para evolución de la competencia: Mantener una vigilancia tecnológica activa. Reforzar continuamente la propuesta de valor única del sistema: la integración de variables térmicas y el análisis comparativo A/B, orientado específicamente al nicho de investigación y construcción sostenible.
+
 •	Para cambios en políticas: Mantener diversificación en los sectores objetivo (académico y empresarial) para no depender exclusivamente de incentivos gubernamentales.
 
