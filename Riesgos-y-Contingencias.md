@@ -4,6 +4,8 @@
 **Análisis de Riesgos**
 
 A continuación, se presentan los principales riesgos que pueden influir en el desarrollo, la implementación y la operación del Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV). Cada uno se analiza considerando su probabilidad de ocurrencia y el impacto que podría generar en el proyecto.
+***
+
 
 | Categoría     | Riesgo                                          | Probabilidad | Impacto | Descripción |
 |---------------|--------------------------------------------------|--------------|---------|-------------|
@@ -19,10 +21,14 @@ A continuación, se presentan los principales riesgos que pueden influir en el d
 | Externos      | Evolución de la competencia                        | Baja         | Medio   | La entrada de soluciones similares o más económicas en el mercado local podría disminuir la ventaja competitiva del sistema. |
 | Externos      | Cambios en políticas de apoyo a energías renovables | Baja | Baja | Aunque es un riesgo el apoyo gubernamental a la transición energética parece estable, por lo que el impacto sería limitado. |
 
+***
+
 
 Estrategias de Contingencia.
 
 Para cada riesgo identificado, se definen las siguientes estrategias de mitigación y contingencia:
+
+***
 
 **Riesgos Técnicos:**
 
@@ -53,4 +59,6 @@ Para cada riesgo identificado, se definen las siguientes estrategias de mitigaci
 •	Para evolución de la competencia: Mantener una vigilancia tecnológica activa. Reforzar continuamente la propuesta de valor única del sistema: la integración de variables térmicas y el análisis comparativo A/B, orientado específicamente al nicho de investigación y construcción sostenible.
 
 •	Para cambios en políticas: Mantener diversificación en los sectores objetivo (académico y empresarial) para no depender exclusivamente de incentivos gubernamentales.
+
+***
 
