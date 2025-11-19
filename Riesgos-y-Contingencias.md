@@ -28,7 +28,7 @@ Estrategias de Contingencia.
 
 Para cada riesgo identificado, se definen las siguientes estrategias de mitigación y contingencia:
 
-***
+
 
 **Riesgos Técnicos:**
 
