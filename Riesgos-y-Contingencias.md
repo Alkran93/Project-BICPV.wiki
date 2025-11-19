@@ -1,6 +1,6 @@
-8. Riesgos y contingencias
+8.** Riesgos y contingencias**
 
-Análisis de Riesgos
+**Análisis de Riesgos**
 A continuación, se presentan los principales riesgos que pueden influir en el desarrollo, la implementación y la operación del Sistema de Monitoreo para Fachadas Fotovoltaicas Inteligentes (BICPV). Cada uno se analiza considerando su probabilidad de ocurrencia y el impacto que podría generar en el proyecto.
 
 | Categoría     | Riesgo                                          | Probabilidad | Impacto | Descripción |
@@ -22,7 +22,7 @@ Estrategias de Contingencia.
 
 Para cada riesgo identificado, se definen las siguientes estrategias de mitigación y contingencia:
 
-Riesgos Técnicos:
+**Riesgos Técnicos:**
 
 •	Para fallos de integración HW/SW: Implementar un protocolo riguroso de pruebas de integración continua (CI/CD) y mantener una estrecha colaboración entre los desarrolladores de software y los ingenieros responsables del hardware. Se designará un "responsable de Integración".
 
@@ -30,7 +30,7 @@ Riesgos Técnicos:
 
 •	Para problemas de escalabilidad: Realizar pruebas de carga regulares y diseñar la arquitectura con principios de escalabilidad horizontal desde el inicio. Utilizar servicios cloud auto escalables (como AWS Aurora o RDS) donde sea posible.
 
-Riesgos Operacionales:
+**Riesgos Operacionales:**
 
 •	Para retrasos en el cronograma: Mantener un buffer de tiempo en la planificación, utilizar metodologías ágiles (Scrum) para priorizar funcionalidades esenciales y realizar seguimientos semanales rigurosos del progreso.
 
@@ -38,7 +38,7 @@ Riesgos Operacionales:
 
 •	Para dependencia del Grupo GRID: Formalizar los acuerdos de colaboración por escrito. Diversificar progresivamente las fuentes de apoyo, buscando alianzas con otros grupos de investigación o entidades externas para reducir la dependencia de un solo aliado.
 
-Riesgos Financieros:
+**Riesgos Financieros:**
 
 •	Para costos operativos superiores: Negociar precios con proveedores de cloud con compromisos de uso a largo plazo. Monitorear mensualmente las métricas de costo por cliente y ajustar la estrategia de precios si es necesario. Mantener un fondo de contingencia.
 
@@ -46,7 +46,7 @@ Riesgos Financieros:
 
 •	Para insuficiencia de financiamiento: Priorizar el desarrollo en función del financiamiento asegurado. Buscar activamente fuentes alternativas como convocatorias del Fondo Emprender (SENA), Ruta N, o capital ángel, presentando el avance del MVP como ventaja.
 
-Riesgos Externos:
+**Riesgos Externos:**
 
 •	Para evolución de la competencia: Mantener una vigilancia tecnológica activa. Reforzar continuamente la propuesta de valor única del sistema: la integración de variables térmicas y el análisis comparativo A/B, orientado específicamente al nicho de investigación y construcción sostenible.
 
